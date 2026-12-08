@@ -1,0 +1,289 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1410" viewBox="0 0 1900 1410" lang="zh-CN">
+  <title>图 3　会籍与门店结账</title>
+  <rect x="0" y="0" width="1900" height="1410" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <rect x="0" y="0" width="1900" height="10" fill="#0C585A" stroke="none" stroke-width="1"/>
+  <text x="50" y="54.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="600" fill="#0C585A">仓储式会员商超运营数据库   /   需求分析</text>
+  <text x="1850" y="54.84" text-anchor="end" font-family="PingFang SC" font-size="19" font-weight="600" fill="#0C585A">数据流程图</text>
+  <text x="50" y="125.84" text-anchor="start" font-family="PingFang SC" font-size="44" font-weight="600" fill="#193537">图 3　1 层图　会籍与门店结账</text>
+  <text x="52" y="168.56" text-anchor="start" font-family="PingFang SC" font-size="21" font-weight="normal" fill="#526762">失效卡转入续费，新会籍周期返回验卡。收银结账保存成交记录，批次扣减交给库存记账。</text>
+  <polyline points="50.00,193.00 1850.00,193.00" fill="none" stroke="#B5C8C1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <g data-from="E1" data-to="1.2">
+    <title>办卡或续费申请、缴费</title>
+    <polyline points="272.50,333.00 630.40,333.00 685.00,333.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="272.50,333.00 630.40,333.00 685.00,333.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="685.00,333.00 672.00,328.00 672.00,338.00" fill="#0C585A"/>
+  </g>
+  <g data-from="1.2" data-to="E1">
+    <title>新卡、缴费凭证</title>
+    <polyline points="716.00,301.00 630.00,305.00 272.50,305.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="716.00,301.00 630.00,305.00 272.50,305.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="272.50,305.00 285.50,310.00 285.50,300.00" fill="#0C585A"/>
+  </g>
+  <g data-from="E2" data-to="1.1">
+    <title>卡号、验卡请求</title>
+    <polyline points="272.50,563.00 633.77,563.00 689.68,572.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="272.50,563.00 633.77,563.00 689.68,572.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="689.68,572.00 677.64,565.00 676.05,574.87" fill="#0C585A"/>
+  </g>
+  <g data-from="1.1" data-to="E2">
+    <title>验卡结果</title>
+    <polyline points="689.68,598.00 633.77,607.00 272.50,607.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="689.68,598.00 633.77,607.00 272.50,607.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="272.50,607.00 285.50,612.00 285.50,602.00" fill="#0C585A"/>
+  </g>
+  <g data-from="E2a" data-to="2.1">
+    <title>商品与数量</title>
+    <polyline points="272.50,760.50 644.51,760.50 704.60,804.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="272.50,760.50 644.51,760.50 704.60,804.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="704.60,804.00 697.00,792.33 691.14,800.43" fill="#0C585A"/>
+  </g>
+  <g data-from="2.1" data-to="E2a">
+    <title>应收金额与小票</title>
+    <polyline points="685.00,830.00 630.40,804.50 272.50,804.50" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="685.00,830.00 630.40,804.50 272.50,804.50" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="272.50,804.50 285.50,809.50 285.50,799.50" fill="#0C585A"/>
+  </g>
+  <g data-from="E1a" data-to="2.1">
+    <title>支付结果</title>
+    <polyline points="272.50,877.50 644.51,877.50 704.60,856.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="272.50,877.50 644.51,877.50 704.60,856.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="704.60,856.00 690.68,855.67 694.04,865.09" fill="#0C585A"/>
+  </g>
+  <g data-from="E2b" data-to="2.2">
+    <title>实际售出批次与数量</title>
+    <polyline points="272.50,1110.00 630.40,1110.00 685.00,1110.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="272.50,1110.00 630.40,1110.00 685.00,1110.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="685.00,1110.00 672.00,1105.00 672.00,1115.00" fill="#0C585A"/>
+  </g>
+  <g data-from="1.1" data-to="1.2">
+    <title>卡失效转续费</title>
+    <polyline points="792.00,533.51 792.00,384.49" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="792.00,533.51 792.00,384.49" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="792.00,384.49 787.00,397.49 797.00,397.49" fill="#0C585A"/>
+  </g>
+  <g data-from="1.2" data-to="1.1">
+    <title>新会籍周期回到验卡</title>
+    <polyline points="908.00,384.49 908.00,533.51" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="908.00,384.49 908.00,533.51" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="908.00,533.51 913.00,520.51 903.00,520.51" fill="#0C585A"/>
+  </g>
+  <g data-from="1.1" data-to="2.1">
+    <title>验卡结果、持卡类型</title>
+    <polyline points="850.00,640.00 850.00,775.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="850.00,640.00 850.00,775.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="850.00,775.00 855.00,762.00 845.00,762.00" fill="#0C585A"/>
+  </g>
+  <g data-from="2.1" data-to="2.2">
+    <title>订单明细与数量</title>
+    <polyline points="850.00,885.00 850.00,1055.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="850.00,885.00 850.00,1055.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="850.00,1055.00 855.00,1042.00 845.00,1042.00" fill="#0C585A"/>
+  </g>
+  <g data-from="2.2" data-to="@5">
+    <title>结账扣减指令（门店地点、订单号、批次、数量）</title>
+    <polyline points="850.00,1165.00 850.00,1216.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="850.00,1165.00 850.00,1216.00" fill="none" stroke="#A44E26" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="850.00,1216.00 855.00,1203.00 845.00,1203.00" fill="#A44E26"/>
+  </g>
+  <g data-from="2.2" data-to="D10">
+    <title>写入</title>
+    <polyline points="1015.00,1110.00 1088.00,1110.00 1088.00,1135.00 1510.00,1135.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1015.00,1110.00 1088.00,1110.00 1088.00,1135.00 1510.00,1135.00" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1510.00,1135.00 1497.00,1130.00 1497.00,1140.00" fill="#36607D"/>
+  </g>
+  <g data-from="1.2" data-to="D2">
+    <title>写入</title>
+    <polyline points="957.24,291.20 1140.43,291.20 1140.43,320.00 1510.00,320.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="957.24,291.20 1140.43,291.20 1140.43,320.00 1510.00,320.00" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1510.00,320.00 1497.00,315.00 1497.00,325.00" fill="#36607D"/>
+  </g>
+  <g data-from="1.2" data-to="D1">
+    <title>写入</title>
+    <polyline points="957.24,374.80 1192.86,374.80 1192.86,495.00 1510.00,495.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="957.24,374.80 1192.86,374.80 1192.86,495.00 1510.00,495.00" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1510.00,495.00 1497.00,490.00 1497.00,500.00" fill="#36607D"/>
+  </g>
+  <g data-from="D3" data-to="2.1">
+    <title>读取</title>
+    <polyline points="1510.00,698.00 1245.29,698.00 1245.29,788.20 957.24,788.20" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1510.00,698.00 1245.29,698.00 1245.29,788.20 957.24,788.20" fill="none" stroke="#47694C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="957.24,788.20 970.24,793.20 970.24,783.20" fill="#47694C"/>
+  </g>
+  <g data-from="D1" data-to="1.2">
+    <title>读取</title>
+    <polyline points="1510.00,472.96 1297.71,472.96 1297.71,333.00 1015.00,333.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1510.00,472.96 1297.71,472.96 1297.71,333.00 1015.00,333.00" fill="none" stroke="#47694C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1015.00,333.00 1028.00,338.00 1028.00,328.00" fill="#47694C"/>
+  </g>
+  <g data-from="2.1" data-to="D8">
+    <title>写入</title>
+    <polyline points="1015.00,830.00 1350.14,830.00 1350.14,841.00 1510.00,841.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1015.00,830.00 1350.14,830.00 1350.14,841.00 1510.00,841.00" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1510.00,841.00 1497.00,836.00 1497.00,846.00" fill="#36607D"/>
+  </g>
+  <g data-from="D1" data-to="1.1">
+    <title>读取</title>
+    <polyline points="1510.00,517.04 1402.57,517.04 1402.57,585.00 1015.00,585.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1510.00,517.04 1402.57,517.04 1402.57,585.00 1015.00,585.00" fill="none" stroke="#47694C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1015.00,585.00 1028.00,590.00 1028.00,580.00" fill="#47694C"/>
+  </g>
+  <g data-from="2.1" data-to="D9">
+    <title>写入</title>
+    <polyline points="957.24,871.80 1455.00,871.80 1455.00,983.00 1510.00,983.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="957.24,871.80 1455.00,871.80 1455.00,983.00 1510.00,983.00" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1510.00,983.00 1497.00,978.00 1497.00,988.00" fill="#36607D"/>
+  </g>
+  <g data-id="1.2" data-kind="p">
+    <title>1.2 办卡与续费登记</title>
+    <ellipse cx="850" cy="333" rx="165.0" ry="55.0" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+    <text x="850" y="325.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#C6E5DD">1.2</text>
+    <text x="850" y="354.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#FFFFFF">办卡与续费登记</text>
+  </g>
+  <g data-id="1.1" data-kind="p">
+    <title>1.1 验卡与会籍核验</title>
+    <ellipse cx="850" cy="585" rx="165.0" ry="55.0" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+    <text x="850" y="577.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#C6E5DD">1.1</text>
+    <text x="850" y="606.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#FFFFFF">验卡与会籍核验</text>
+  </g>
+  <g data-id="2.1" data-kind="p">
+    <title>2.1 会员价计价与收银结账</title>
+    <ellipse cx="850" cy="830" rx="165.0" ry="55.0" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+    <text x="850" y="822.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#C6E5DD">2.1</text>
+    <text x="850" y="851.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#FFFFFF">会员价计价与收银结账</text>
+  </g>
+  <g data-id="2.2" data-kind="p">
+    <title>2.2 销售批次登记与库存扣减</title>
+    <ellipse cx="850" cy="1110" rx="165.0" ry="55.0" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+    <text x="850" y="1102.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#C6E5DD">2.2</text>
+    <text x="850" y="1131.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#FFFFFF">销售批次登记与库存扣减</text>
+  </g>
+  <g data-id="E1" data-kind="e">
+    <title>E1 顾客 · 持卡人</title>
+    <rect x="47.5" y="296.0" width="225" height="74" fill="#EAF1F4" stroke="#36607D" stroke-width="2"/>
+    <text x="160" y="326.12" text-anchor="middle" font-family="PingFang SC" font-size="17" font-weight="600" fill="#36607D">E1</text>
+    <text x="160" y="353.84" text-anchor="middle" font-family="PingFang SC" font-size="19" font-weight="600" fill="#193537">顾客 · 持卡人</text>
+  </g>
+  <g data-id="E2" data-kind="e">
+    <title>E2 门店 · 会籍 / 收银</title>
+    <rect x="47.5" y="548.0" width="225" height="74" fill="#EAF1F4" stroke="#36607D" stroke-width="2"/>
+    <text x="160" y="578.12" text-anchor="middle" font-family="PingFang SC" font-size="17" font-weight="600" fill="#36607D">E2</text>
+    <text x="160" y="605.84" text-anchor="middle" font-family="PingFang SC" font-size="19" font-weight="600" fill="#193537">门店 · 会籍 / 收银</text>
+  </g>
+  <g data-id="E2a" data-kind="e">
+    <title>E2* 门店 · 收银</title>
+    <rect x="47.5" y="745.5" width="225" height="74" fill="#EAF1F4" stroke="#36607D" stroke-width="2"/>
+    <text x="160" y="775.62" text-anchor="middle" font-family="PingFang SC" font-size="17" font-weight="600" fill="#36607D">E2*</text>
+    <text x="160" y="803.34" text-anchor="middle" font-family="PingFang SC" font-size="19" font-weight="600" fill="#193537">门店 · 收银</text>
+  </g>
+  <g data-id="E1a" data-kind="e">
+    <title>E1* 顾客 · 持卡人</title>
+    <rect x="47.5" y="840.5" width="225" height="74" fill="#EAF1F4" stroke="#36607D" stroke-width="2"/>
+    <text x="160" y="870.62" text-anchor="middle" font-family="PingFang SC" font-size="17" font-weight="600" fill="#36607D">E1*</text>
+    <text x="160" y="898.34" text-anchor="middle" font-family="PingFang SC" font-size="19" font-weight="600" fill="#193537">顾客 · 持卡人</text>
+  </g>
+  <g data-id="E2b" data-kind="e">
+    <title>E2* 门店 · 收银</title>
+    <rect x="47.5" y="1073.0" width="225" height="74" fill="#EAF1F4" stroke="#36607D" stroke-width="2"/>
+    <text x="160" y="1103.12" text-anchor="middle" font-family="PingFang SC" font-size="17" font-weight="600" fill="#36607D">E2*</text>
+    <text x="160" y="1130.84" text-anchor="middle" font-family="PingFang SC" font-size="19" font-weight="600" fill="#193537">门店 · 收银</text>
+  </g>
+  <g data-id="@5" data-kind="b">
+    <title>P5 库存记账</title>
+    <ellipse cx="850" cy="1252" rx="112.5" ry="36.0" fill="#FFF0E3" stroke="#A44E26" stroke-width="2.2"/>
+    <text x="850" y="1244.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#A44E26">P5</text>
+    <text x="850" y="1273.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#A44E26">库存记账</text>
+  </g>
+  <g data-id="D2" data-kind="d">
+    <title>D2 会籍缴费记录</title>
+    <rect x="1510.0" y="291.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1850.00,291.00 1510.00,291.00 1510.00,349.00 1850.00,349.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1575.00,291.00 1575.00,349.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1542.5" y="327.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D2</text>
+    <text x="1588.0" y="326.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">会籍缴费记录</text>
+  </g>
+  <g data-id="D1" data-kind="d">
+    <title>D1 会员卡与会籍</title>
+    <rect x="1510.0" y="466.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1850.00,466.00 1510.00,466.00 1510.00,524.00 1850.00,524.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1575.00,466.00 1575.00,524.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1542.5" y="502.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D1</text>
+    <text x="1588.0" y="501.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">会员卡与会籍</text>
+  </g>
+  <g data-id="D3" data-kind="d">
+    <title>D3 商品与价格</title>
+    <rect x="1510.0" y="669.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1850.00,669.00 1510.00,669.00 1510.00,727.00 1850.00,727.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1575.00,669.00 1575.00,727.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1542.5" y="705.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D3</text>
+    <text x="1588.0" y="704.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">商品与价格</text>
+  </g>
+  <g data-id="D8" data-kind="d">
+    <title>D8 订单与订单明细（含顾客类型）</title>
+    <rect x="1510.0" y="812.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1850.00,812.00 1510.00,812.00 1510.00,870.00 1850.00,870.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1575.00,812.00 1575.00,870.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1542.5" y="848.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D8</text>
+    <text x="1588.0" y="836.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">订单与订单明细</text>
+  <text x="1588.0" y="859.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">（含顾客类型）</text>
+  </g>
+  <g data-id="D9" data-kind="d">
+    <title>D9 支付与退款记录</title>
+    <rect x="1510.0" y="954.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1850.00,954.00 1510.00,954.00 1510.00,1012.00 1850.00,1012.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1575.00,954.00 1575.00,1012.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1542.5" y="990.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D9</text>
+    <text x="1588.0" y="989.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">支付与退款记录</text>
+  </g>
+  <g data-id="D10" data-kind="d">
+    <title>D10 实际销售批次</title>
+    <rect x="1510.0" y="1106.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1850.00,1106.00 1510.00,1106.00 1510.00,1164.00 1850.00,1164.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1575.00,1106.00 1575.00,1164.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1542.5" y="1142.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D10</text>
+    <text x="1588.0" y="1141.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">实际销售批次</text>
+  </g>
+  <rect x="394.8235294117647" y="308.56" width="190.35294117647058" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="325.48" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">办卡或续费申请、缴费</text>
+  <rect x="422.1764705882353" y="538.56" width="135.64705882352942" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="555.48" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">卡号、验卡请求</text>
+  <rect x="449.52941176470586" y="582.56" width="80.94117647058823" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="599.48" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">验卡结果</text>
+  <rect x="440.4117647058824" y="736.06" width="99.17647058823529" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="752.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">商品与数量</text>
+  <rect x="422.1764705882353" y="780.06" width="135.64705882352942" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="796.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">应收金额与小票</text>
+  <rect x="449.52941176470586" y="853.06" width="80.94117647058823" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="869.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">支付结果</text>
+  <rect x="403.94117647058823" y="1085.56" width="172.11764705882354" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="1102.48" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">实际售出批次与数量</text>
+  <rect x="668.5882352941177" y="441.56" width="117.41176470588236" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="782" y="458.48" text-anchor="end" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">卡失效转续费</text>
+  <rect x="915" y="441.56" width="172.11764705882354" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="919" y="458.48" text-anchor="start" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">新会籍周期回到验卡</text>
+  <rect x="858" y="697.06" width="172.11764705882354" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="862" y="713.98" text-anchor="start" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">验卡结果、持卡类型</text>
+  <rect x="858" y="959.56" width="135.64705882352942" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="862" y="976.48" text-anchor="start" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">订单明细与数量</text>
+  <rect x="858.50" y="1180.56" width="403.00" height="20.16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="862" y="1197.48" text-anchor="start" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#A44E26">结账扣减指令（门店地点、订单号、批次、数量）</text>
+  <polyline points="50.00,1295.00 1850.00,1295.00" fill="none" stroke="#B5C8C1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="50" y="1319" width="30" height="18" fill="#EAF1F4" stroke="#36607D" stroke-width="1.6"/>
+  <text x="92" y="1334.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">外部实体</text>
+  <ellipse cx="212" cy="1328" rx="16" ry="10" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+  <text x="239" y="1334.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">数据加工</text>
+  <ellipse cx="359" cy="1328" rx="16" ry="10" fill="#FFF0E3" stroke="#A44E26" stroke-width="2.2"/>
+  <text x="386" y="1334.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">相邻加工</text>
+  <polyline points="521.00,1319.00 491.00,1319.00 491.00,1337.00 521.00,1337.00" fill="none" stroke="#47694C" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="498.00,1319.00 498.00,1337.00" fill="none" stroke="#47694C" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="533" y="1334.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">数据存储</text>
+  <polyline points="638.00,1328.00 665.00,1328.00" fill="none" stroke="#0C585A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="670.00,1328.00 661.00,1324.00 661.00,1332.00" fill="#0C585A"/>
+  <text x="680" y="1334.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">数据流</text>
+  <text x="1850" y="1334.12" text-anchor="end" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">依据第 3 步 71 步业务流程与第 4 步基线</text>
+  <text x="50" y="1384.4" text-anchor="start" font-family="PingFang SC" font-size="15" font-weight="normal" fill="#67817B">数据流程图 · 需求分析</text>
+  <text x="1850" y="1384.76" text-anchor="end" font-family="PingFang SC" font-size="16" font-weight="600" fill="#67817B">03 / 07</text>
+<rect x="423.50" y="279.08" width="133.00" height="20.16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="296" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">新卡、缴费凭证</text>
+  <text x="358" y="1384" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#67817B">办卡/续费完成后向顾客返回新卡与缴费凭证。</text>
+  </svg>

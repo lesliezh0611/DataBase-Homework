@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1930" height="1285" viewBox="0 0 1930 1285" lang="zh-CN">
+  <title>图 6　库存记账</title>
+  <rect x="0" y="0" width="1930" height="1285" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <rect x="0" y="0" width="1930" height="10" fill="#0C585A" stroke="none" stroke-width="1"/>
+  <text x="50" y="54.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="600" fill="#0C585A">仓储式会员商超运营数据库   /   需求分析</text>
+  <text x="1880" y="54.84" text-anchor="end" font-family="PingFang SC" font-size="19" font-weight="600" fill="#0C585A">数据流程图</text>
+  <text x="50" y="125.84" text-anchor="start" font-family="PingFang SC" font-size="44" font-weight="600" fill="#193537">图 6　1 层图　库存记账</text>
+  <text x="52" y="168.56" text-anchor="start" font-family="PingFang SC" font-size="21" font-weight="normal" fill="#526762">可售量等于在库量减去预占量。批次档案与实际销售批次供记账核对，盘点与报损按实盘数量调整库存。</text>
+  <polyline points="50.00,193.00 1880.00,193.00" fill="none" stroke="#B5C8C1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <g data-from="@others" data-to="5.1">
+    <title>入库、扣减、预占、释放、报损指令</title>
+    <polyline points="329.00,370.00 642.20,370.00 694.00,370.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="329.00,370.00 642.20,370.00 694.00,370.00" fill="none" stroke="#A44E26" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="694.00,370.00 681.00,365.00 681.00,375.00" fill="#A44E26"/>
+  </g>
+  <g data-from="5.2" data-to="@3">
+    <title>可售量与预占结果（履约仓、批次）</title>
+    <polyline points="697.96,677.00 639.73,632.00 276.50,632.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="697.96,677.00 639.73,632.00 276.50,632.00" fill="none" stroke="#A44E26" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="276.50,632.00 289.50,637.00 289.50,627.00" fill="#A44E26"/>
+  </g>
+  <g data-from="5.2" data-to="@4">
+    <title>补货提醒</title>
+    <polyline points="697.96,703.00 639.73,748.00 276.50,748.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="697.96,703.00 639.73,748.00 276.50,748.00" fill="none" stroke="#A44E26" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="276.50,748.00 289.50,753.00 289.50,743.00" fill="#A44E26"/>
+  </g>
+  <g data-from="E6" data-to="5.3">
+    <title>盘点单、报损单、实盘数量</title>
+    <polyline points="276.50,1005.00 636.88,1005.00 694.00,1005.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="276.50,1005.00 636.88,1005.00 694.00,1005.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="694.00,1005.00 681.00,1000.00 681.00,1010.00" fill="#0C585A"/>
+  </g>
+  <g data-from="5.2" data-to="E2">
+    <title>门店库存与可售量结果</title>
+    <polyline points="770.00,740.00 650.00,859.00 276.50,859.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="770.00,740.00 650.00,859.00 276.50,859.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="276.50,859.00 289.50,864.00 289.50,854.00" fill="#0C585A"/>
+  </g>
+  <g data-from="5.1" data-to="5.2">
+    <title>结存与预占量</title>
+    <polyline points="855.00,429.00 855.00,631.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="855.00,429.00 855.00,631.00" fill="none" stroke="#0C585A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="855.00,631.00 860.00,618.00 850.00,618.00" fill="#0C585A"/>
+  </g>
+  <g data-from="5.1" data-to="D7">
+    <title>写入</title>
+    <polyline points="959.64,414.84 1100.00,414.84 1100.00,982.96 1525.00,982.96" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="959.64,414.84 1100.00,414.84 1100.00,982.96 1525.00,982.96" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1525.00,982.96 1512.00,977.96 1512.00,987.96" fill="#36607D"/>
+  </g>
+  <g data-from="5.1" data-to="D6">
+    <title>写入</title>
+    <polyline points="1003.92,392.42 1140.00,392.42 1140.00,603.98 1525.00,603.98" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1003.92,392.42 1140.00,392.42 1140.00,603.98 1525.00,603.98" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1525.00,603.98 1512.00,598.98 1512.00,608.98" fill="#36607D"/>
+  </g>
+  <g data-from="D6" data-to="5.1">
+    <title>读取</title>
+    <polyline points="1525.00,592.96 1180.00,592.96 1180.00,370.00 1016.00,370.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1525.00,592.96 1180.00,592.96 1180.00,370.00 1016.00,370.00" fill="none" stroke="#47694C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1016.00,370.00 1029.00,375.00 1029.00,365.00" fill="#47694C"/>
+  </g>
+  <g data-from="5.2" data-to="D15">
+    <title>写入</title>
+    <polyline points="959.64,734.84 1220.00,734.84 1220.00,790.00 1525.00,790.00" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="959.64,734.84 1220.00,734.84 1220.00,790.00 1525.00,790.00" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1525.00,790.00 1512.00,785.00 1512.00,795.00" fill="#36607D"/>
+  </g>
+  <g data-from="5.3" data-to="D7">
+    <title>写入</title>
+    <polyline points="959.64,1049.84 1260.00,1049.84 1260.00,1027.04 1525.00,1027.04" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="959.64,1049.84 1260.00,1049.84 1260.00,1027.04 1525.00,1027.04" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1525.00,1027.04 1512.00,1022.04 1512.00,1032.04" fill="#36607D"/>
+  </g>
+  <g data-from="D6" data-to="5.2">
+    <title>读取</title>
+    <polyline points="1525.00,615.00 1300.00,615.00 1300.00,645.16 959.64,645.16" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1525.00,615.00 1300.00,615.00 1300.00,645.16 959.64,645.16" fill="none" stroke="#47694C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="959.64,645.16 972.64,650.16 972.64,640.16" fill="#47694C"/>
+  </g>
+  <g data-from="D6" data-to="5.3">
+    <title>读取</title>
+    <polyline points="1525.00,626.02 1340.00,626.02 1340.00,960.16 959.64,960.16" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1525.00,626.02 1340.00,626.02 1340.00,960.16 959.64,960.16" fill="none" stroke="#47694C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="959.64,960.16 972.64,965.16 972.64,955.16" fill="#47694C"/>
+  </g>
+  <g data-from="D10" data-to="5.1">
+    <title>读取</title>
+    <polyline points="1525.00,418.00 1380.00,418.00 1380.00,347.58 1003.92,347.58" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1525.00,418.00 1380.00,418.00 1380.00,347.58 1003.92,347.58" fill="none" stroke="#47694C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1003.92,347.58 1016.92,352.58 1016.92,342.58" fill="#47694C"/>
+  </g>
+  <g data-from="5.3" data-to="D6">
+    <title>写入</title>
+    <polyline points="1016.00,1005.00 1420.00,1005.00 1420.00,637.04 1525.00,637.04" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1016.00,1005.00 1420.00,1005.00 1420.00,637.04 1525.00,637.04" fill="none" stroke="#36607D" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="1525.00,637.04 1512.00,632.04 1512.00,642.04" fill="#36607D"/>
+  </g>
+  <g data-from="D5" data-to="5.1">
+    <title>读取</title>
+    <polyline points="1525.00,285.00 1460.00,285.00 1460.00,325.16 959.64,325.16" fill="none" stroke="#FFFFFF" stroke-width="7.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1525.00,285.00 1460.00,285.00 1460.00,325.16 959.64,325.16" fill="none" stroke="#47694C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="959.64,325.16 972.64,330.16 972.64,320.16" fill="#47694C"/>
+  </g>
+  <g data-id="5.1" data-kind="p">
+    <title>5.1 库存变动记账</title>
+    <ellipse cx="855" cy="370" rx="161.0" ry="59.0" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+    <text x="855" y="362.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#C6E5DD">5.1</text>
+    <text x="855" y="391.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#FFFFFF">库存变动记账</text>
+  </g>
+  <g data-id="5.2" data-kind="p">
+    <title>5.2 可售量计算与补货判定</title>
+    <ellipse cx="855" cy="690" rx="161.0" ry="59.0" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+    <text x="855" y="682.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#C6E5DD">5.2</text>
+    <text x="855" y="711.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#FFFFFF">可售量计算与补货判定</text>
+  </g>
+  <g data-id="5.3" data-kind="p">
+    <title>5.3 盘点与报损</title>
+    <ellipse cx="855" cy="1005" rx="161.0" ry="59.0" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+    <text x="855" y="997.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#C6E5DD">5.3</text>
+    <text x="855" y="1026.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#FFFFFF">盘点与报损</text>
+  </g>
+  <g data-id="@others" data-kind="b">
+    <title>其他加工 （P2 / P3 / P4 / P6）</title>
+    <ellipse cx="190" cy="370.0" rx="139.0" ry="42.0" fill="#FFF0E3" stroke="#A44E26" stroke-width="2.2"/>
+    <text x="190" y="362.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#A44E26">其他加工</text>
+    <text x="190" y="391.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#A44E26">（P2 / P3 / P4 / P6）</text>
+  </g>
+  <g data-id="@3" data-kind="b">
+    <title>P3 线上订单与履约</title>
+    <ellipse cx="164" cy="632.0" rx="112.5" ry="37.0" fill="#FFF0E3" stroke="#A44E26" stroke-width="2.2"/>
+    <text x="164" y="624.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#A44E26">P3</text>
+    <text x="164" y="653.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#A44E26">线上订单与履约</text>
+  </g>
+  <g data-id="@4" data-kind="b">
+    <title>P4 采购验收入库</title>
+    <ellipse cx="164" cy="748.0" rx="112.5" ry="37.0" fill="#FFF0E3" stroke="#A44E26" stroke-width="2.2"/>
+    <text x="164" y="740.98" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#A44E26">P4</text>
+    <text x="164" y="769.06" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#A44E26">采购验收入库</text>
+  </g>
+  <g data-id="E2" data-kind="e">
+    <title>E2 门店</title>
+    <rect x="51.5" y="822" width="225" height="74" fill="#EAF1F4" stroke="#36607D" stroke-width="2"/>
+    <text x="164" y="852" text-anchor="middle" font-family="PingFang SC" font-size="17" font-weight="600" fill="#36607D">E2</text>
+    <text x="164" y="880" text-anchor="middle" font-family="PingFang SC" font-size="19" font-weight="600" fill="#193537">门店</text>
+  </g>
+  <g data-id="E6" data-kind="e">
+    <title>E6 内部岗位 · 库存管理员</title>
+    <rect x="51.5" y="968.0" width="225" height="74" fill="#EAF1F4" stroke="#36607D" stroke-width="2"/>
+    <text x="164" y="998.12" text-anchor="middle" font-family="PingFang SC" font-size="17" font-weight="600" fill="#36607D">E6</text>
+    <text x="164" y="1025.84" text-anchor="middle" font-family="PingFang SC" font-size="19" font-weight="600" fill="#193537">内部岗位 · 库存管理员</text>
+  </g>
+  <g data-id="D5" data-kind="d">
+    <title>D5 商品批次</title>
+    <rect x="1525.0" y="256.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1865.00,256.00 1525.00,256.00 1525.00,314.00 1865.00,314.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1590.00,256.00 1590.00,314.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1557.5" y="292.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D5</text>
+    <text x="1603.0" y="291.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">商品批次</text>
+  </g>
+  <g data-id="D10" data-kind="d">
+    <title>D10 实际销售批次</title>
+    <rect x="1525.0" y="389.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1865.00,389.00 1525.00,389.00 1525.00,447.00 1865.00,447.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1590.00,389.00 1590.00,447.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1557.5" y="425.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D10</text>
+    <text x="1603.0" y="424.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">实际销售批次</text>
+  </g>
+  <g data-id="D6" data-kind="d">
+    <title>D6 批次库存</title>
+    <rect x="1525.0" y="586.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1865.00,586.00 1525.00,586.00 1525.00,644.00 1865.00,644.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1590.00,586.00 1590.00,644.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1557.5" y="622.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D6</text>
+    <text x="1603.0" y="621.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">批次库存</text>
+  </g>
+  <g data-id="D15" data-kind="d">
+    <title>D15 补货提醒</title>
+    <rect x="1525.0" y="761.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1865.00,761.00 1525.00,761.00 1525.00,819.00 1865.00,819.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1590.00,761.00 1590.00,819.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1557.5" y="797.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D15</text>
+    <text x="1603.0" y="796.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">补货提醒</text>
+  </g>
+  <g data-id="D7" data-kind="d">
+    <title>D7 库存流水</title>
+    <rect x="1525.0" y="976.0" width="340" height="58" fill="#EDF3E8" stroke="none" stroke-width="1"/>
+    <polyline points="1865.00,976.00 1525.00,976.00 1525.00,1034.00 1865.00,1034.00" fill="none" stroke="#47694C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <polyline points="1590.00,976.00 1590.00,1034.00" fill="none" stroke="#47694C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="1557.5" y="1012.56" text-anchor="middle" font-family="PingFang SC" font-size="21" font-weight="600" fill="#47694C">D7</text>
+    <text x="1603.0" y="1011.84" text-anchor="start" font-family="PingFang SC" font-size="19" font-weight="normal" fill="#193537">库存流水</text>
+  </g>
+  <rect x="359.11764705882354" y="345.56" width="299.7647058823529" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="509" y="362.48" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#A44E26">入库、扣减、预占、释放、报损指令</text>
+  <rect x="350.50" y="608.50" width="279.00" height="19.04" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="624.48" text-anchor="middle" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#A44E26">可售量与预占结果（履约仓、批次）</text>
+  <rect x="449.52941176470586" y="723.56" width="80.94117647058823" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="740.48" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#A44E26">补货提醒</text>
+  <rect x="376.5882352941176" y="980.56" width="226.82352941176472" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="490" y="997.48" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">盘点单、报损单、实盘数量</text>
+  <rect x="863" y="519.56" width="117.41176470588236" height="20.88" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="867" y="536.48" text-anchor="start" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">结存与预占量</text>
+  <polyline points="50.00,1170.00 1880.00,1170.00" fill="none" stroke="#B5C8C1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="50" y="1194" width="30" height="18" fill="#EAF1F4" stroke="#36607D" stroke-width="1.6"/>
+  <text x="92" y="1209.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">外部实体</text>
+  <ellipse cx="212" cy="1203" rx="16" ry="10" fill="#0C585A" stroke="#0C585A" stroke-width="2.2"/>
+  <text x="239" y="1209.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">数据加工</text>
+  <ellipse cx="359" cy="1203" rx="16" ry="10" fill="#FFF0E3" stroke="#A44E26" stroke-width="2.2"/>
+  <text x="386" y="1209.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">相邻加工</text>
+  <polyline points="521.00,1194.00 491.00,1194.00 491.00,1212.00 521.00,1212.00" fill="none" stroke="#47694C" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="498.00,1194.00 498.00,1212.00" fill="none" stroke="#47694C" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="533" y="1209.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">数据存储</text>
+  <polyline points="638.00,1203.00 665.00,1203.00" fill="none" stroke="#0C585A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="670.00,1203.00 661.00,1199.00 661.00,1207.00" fill="#0C585A"/>
+  <text x="680" y="1209.12" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">数据流</text>
+  <text x="1880" y="1209.12" text-anchor="end" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#526762">依据第 3 步 71 步业务流程与第 4 步基线</text>
+  <text x="50" y="1259.4" text-anchor="start" font-family="PingFang SC" font-size="15" font-weight="normal" fill="#67817B">数据流程图 · 需求分析</text>
+  <text x="1880" y="1259.76" text-anchor="end" font-family="PingFang SC" font-size="16" font-weight="600" fill="#67817B">06 / 07</text>
+<text x="52" y="1121" text-anchor="start" font-family="PingFang SC" font-size="17" font-weight="normal" fill="#67817B">5.1 按地点编号与批次号记账。门店扣减用门店地点，线上用履约仓，入库用收货地点，退货处置用退回地点。</text>
+  <rect x="397.50" y="833.08" width="187.00" height="20.16" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="491" y="850" text-anchor="middle" font-family="PingFang SC" font-size="18" font-weight="normal" fill="#0C585A">门店库存与可售量结果</text>
+  </svg>
