@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>业务流程图1　会籍与结账</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #F2F2F2;
+      --color-ink: #404040;
+      --font-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+    }
+    .frame { max-width: 1612px; width: 100%; margin-inline: auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .diagram-container:focus-visible { outline: 2px solid #0B4189; outline-offset: -2px; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    svg { width: 100%; min-width: 1612px; height: auto; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1 id="page-title" class="visually-hidden">业务流程图1　会籍与结账</h1>
+
+    <div class="diagram-container" role="region" tabindex="0" aria-labelledby="page-title">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1612 768" role="img" aria-labelledby="business-flow-1-title business-flow-1-desc">
+        <title id="business-flow-1-title">业务流程图1　会籍与结账</title>
+        <desc id="business-flow-1-desc">业务流程图1　会籍与结账。左段和右段分别从上至下，B 连接两个阶段，泳道表明每个动作或结果所对应的角色。</desc>
+        <defs>
+          <marker id="business-flow-1-gray" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 10 4 L 0 8 Z" fill="#666666" />
+          </marker>
+          <marker id="business-flow-1-blue" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 10 4 L 0 8 Z" fill="#0B4189" />
+          </marker>
+        </defs>
+        <rect width="1612" height="768" fill="#F2F2F2" />
+        <g data-panel="前段">
+          <rect x="28" y="24" width="188" height="666" fill="#F6F6F6" />
+          <rect x="28" y="24" width="188" height="58" fill="#E3EAF3" />
+          <text x="122" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">会员</text>
+          <rect x="216" y="24" width="188" height="666" fill="#EDF0F4" />
+          <rect x="216" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="216" y1="24" x2="216" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="310" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">会籍业务员</text>
+          <rect x="404" y="24" width="188" height="666" fill="#F6F6F6" />
+          <rect x="404" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="404" y1="24" x2="404" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="498" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">门店收银员</text>
+          <rect x="592" y="24" width="188" height="666" fill="#EDF0F4" />
+          <rect x="592" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="592" y1="24" x2="592" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="686" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">门店系统（库存）</text>
+          <rect x="28" y="24" width="752" height="666" rx="4" fill="none" stroke="#BBC9D9" stroke-width="1.2" />
+          <line x1="28" y1="82" x2="780" y2="82" stroke="#BBC9D9" stroke-width="1" />
+        </g>
+        <g data-panel="后段">
+          <rect x="832" y="24" width="188" height="666" fill="#F6F6F6" />
+          <rect x="832" y="24" width="188" height="58" fill="#E3EAF3" />
+          <text x="926" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">会员</text>
+          <rect x="1020" y="24" width="188" height="666" fill="#EDF0F4" />
+          <rect x="1020" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="1020" y1="24" x2="1020" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="1114" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">会籍业务员</text>
+          <rect x="1208" y="24" width="188" height="666" fill="#F6F6F6" />
+          <rect x="1208" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="1208" y1="24" x2="1208" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="1302" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">门店收银员</text>
+          <rect x="1396" y="24" width="188" height="666" fill="#EDF0F4" />
+          <rect x="1396" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="1396" y1="24" x2="1396" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="1490" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">门店系统（库存）</text>
+          <rect x="832" y="24" width="752" height="666" rx="4" fill="none" stroke="#BBC9D9" stroke-width="1.2" />
+          <line x1="832" y1="82" x2="1584" y2="82" stroke="#BBC9D9" stroke-width="1" />
+        </g>
+        <g data-from="1" data-to="2" data-label="">
+          <title>会员到店购物 → 出示本人会员卡</title>
+          <path d="M 122 196 V 236" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="2" data-to="3" data-label="">
+          <title>出示本人会员卡 → 扫码验卡，查卡状态与会籍周期</title>
+          <path d="M 122 284 V 295 Q 122 303 130 303 H 678 Q 686 303 686 311 V 322" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="3" data-to="4" data-label="">
+          <title>扫码验卡，查卡状态与会籍周期 → 卡有效？</title>
+          <path d="M 686 374 V 382 Q 686 390 678 390 H 506 Q 498 390 498 398 V 406" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="4" data-to="5" data-label="否">
+          <title>否：卡有效？ → 登记续费或办卡，新增会籍周期</title>
+          <path d="M 416 436 H 318 Q 310 436 310 444 V 497" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="4" data-to="6" data-label="是">
+          <title>是：卡有效？ → 扫描商品，读取会员价</title>
+          <path d="M 498 466 V 497" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-blue)" />
+        </g>
+        <g data-from="5" data-to="3" data-label="A" data-connector="A">
+          <title>登记续费或办卡，新增会籍周期 → 扫码验卡，查卡状态与会籍周期</title>
+        </g>
+        <g data-from="6" data-to="7" data-label="" data-connector="B">
+          <title>扫描商品，读取会员价 → 确认金额并支付</title>
+          <path d="M 498 551 V 570" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+          <path d="M 926 117 V 148" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="7" data-to="8" data-label="">
+          <title>确认金额并支付 → 生成订单、明细与支付记录</title>
+          <path d="M 926 196 V 206.5 Q 926 214.5 934 214.5 H 1482 Q 1490 214.5 1490 222.5 V 233" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="8" data-to="9" data-label="">
+          <title>生成订单、明细与支付记录 → 登记实际售出批次与各批数量</title>
+          <path d="M 1490 287 V 296 Q 1490 304 1482 304 H 1310 Q 1302 304 1302 312 V 321" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="9" data-to="10" data-label="">
+          <title>登记实际售出批次与各批数量 → 扣减对应批次库存，写库存流水</title>
+          <path d="M 1302 375 V 384.5 Q 1302 392.5 1310 392.5 H 1482 Q 1490 392.5 1490 400.5 V 410" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="10" data-to="11" data-label="">
+          <title>扣减对应批次库存，写库存流水 → 打印小票并交付商品</title>
+          <path d="M 1490 462 V 471.5 Q 1490 479.5 1482 479.5 H 1310 Q 1302 479.5 1302 487.5 V 497" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <g data-from="11" data-to="12" data-label="">
+          <title>打印小票并交付商品 → 取货离店</title>
+          <path d="M 1302 551 V 561.5 Q 1302 569.5 1294 569.5 H 934 Q 926 569.5 926 577.5 V 588" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-1-gray)" />
+        </g>
+        <rect x="379" y="408" width="22" height="20" rx="2" fill="#F6F6F6" />
+        <text x="390" y="422.8" fill="#404040" font-size="14" font-weight="700" text-anchor="middle">否</text>
+        <rect x="508" y="466" width="22" height="20" rx="2" fill="#F6F6F6" />
+        <text x="519" y="480.8" fill="#0B4189" font-size="14" font-weight="700" text-anchor="middle">是</text>
+        <g data-id="1" data-role-index="0" data-kind="start">
+          <title>会员到店购物</title>
+          <rect x="40" y="148" width="164" height="48" rx="24" fill="#0B4189" />
+          <text x="122" y="178.12" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">会员到店购物</text>
+        </g>
+        <g data-id="2" data-role-index="0" data-kind="step">
+          <title>出示本人会员卡</title>
+          <rect x="40" y="236" width="164" height="48" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="122" y="266.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">出示本人会员卡</text>
+        </g>
+        <g data-id="3" data-role-index="3" data-kind="step">
+          <title>扫码验卡，查卡状态与会籍周期</title>
+          <rect x="604" y="322" width="164" height="52" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="686" y="343.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">扫码验卡，</text>
+          <text x="686" y="364.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">查卡状态与会籍周期</text>
+        </g>
+        <g data-id="4" data-role-index="2" data-kind="decision">
+          <title>卡有效？</title>
+          <path d="M 498.0 406.0 L 580.0 436 L 498.0 466.0 L 416.0 436 Z" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.6" />
+          <text x="498" y="441.76" fill="#0B4189" font-size="16" font-weight="700" text-anchor="middle">卡有效？</text>
+        </g>
+        <g data-id="5" data-role-index="1" data-kind="step">
+          <title>登记续费或办卡，新增会籍周期</title>
+          <rect x="228" y="497" width="164" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="310" y="519.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">登记续费或办卡，</text>
+          <text x="310" y="541.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">新增会籍周期</text>
+        </g>
+        <g data-id="6" data-role-index="2" data-kind="step">
+          <title>扫描商品，读取会员价</title>
+          <rect x="416" y="497" width="164" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="498" y="519.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">扫描商品，</text>
+          <text x="498" y="541.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">读取会员价</text>
+        </g>
+        <g data-id="7" data-role-index="0" data-kind="step">
+          <title>确认金额并支付</title>
+          <rect x="844" y="148" width="164" height="48" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="926" y="178.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">确认金额并支付</text>
+        </g>
+        <g data-id="8" data-role-index="3" data-kind="step">
+          <title>生成订单、明细与支付记录</title>
+          <rect x="1408" y="233" width="164" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1490" y="255.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">生成订单、明细</text>
+          <text x="1490" y="277.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">与支付记录</text>
+        </g>
+        <g data-id="9" data-role-index="2" data-kind="step">
+          <title>登记实际售出批次与各批数量</title>
+          <rect x="1220" y="321" width="164" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1302" y="343.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">登记实际售出批次</text>
+          <text x="1302" y="365.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">与各批数量</text>
+        </g>
+        <g data-id="10" data-role-index="3" data-kind="step">
+          <title>扣减对应批次库存，写库存流水</title>
+          <rect x="1408" y="410" width="164" height="52" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1490" y="431.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">扣减对应批次库存，</text>
+          <text x="1490" y="452.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">写库存流水</text>
+        </g>
+        <g data-id="11" data-role-index="2" data-kind="step">
+          <title>打印小票并交付商品</title>
+          <rect x="1220" y="497" width="164" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1302" y="519.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">打印小票</text>
+          <text x="1302" y="541.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">并交付商品</text>
+        </g>
+        <g data-id="12" data-role-index="0" data-kind="end">
+          <title>取货离店</title>
+          <rect x="844" y="588" width="164" height="48" rx="24" fill="#0B4189" />
+          <text x="926" y="618.12" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">取货离店</text>
+        </g>
+        <g data-connector="A" data-direction="out">
+          <circle cx="388" cy="495" r="11" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.6" />
+          <text x="388" y="499.8" fill="#0B4189" font-size="13" font-weight="700" text-anchor="middle">A</text>
+        </g>
+        <g data-connector="A" data-direction="in">
+          <circle cx="764" cy="320" r="11" fill="#0B4189" stroke="#0B4189" stroke-width="1.6" />
+          <text x="764" y="324.8" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">A</text>
+        </g>
+        <g data-connector="B" data-direction="out">
+          <circle cx="498" cy="582" r="12" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.6" />
+          <text x="498" y="586.8" fill="#0B4189" font-size="13" font-weight="700" text-anchor="middle">B</text>
+        </g>
+        <g data-connector="B" data-direction="in">
+          <circle cx="926" cy="105" r="12" fill="#0B4189" stroke="#0B4189" stroke-width="1.6" />
+          <text x="926" y="109.8" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">B</text>
+        </g>
+        <rect x="28" y="706" width="28" height="16" rx="8" fill="#0B4189" stroke="#0B4189" />
+        <text x="66" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">开始 / 结束</text>
+        <rect x="161" y="706" width="28" height="16" rx="3" fill="#F2F2F2" stroke="#0B4189" />
+        <text x="199" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">处理步骤</text>
+        <path d="M 279 714 L 293 706 L 307 714 L 293 722 Z" fill="#E3EAF3" stroke="#0B4189" />
+        <text x="317" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">判断条件</text>
+        <circle cx="410" cy="714" r="9" fill="#F2F2F2" stroke="#0B4189" />
+        <text x="410" y="718" fill="#0B4189" font-size="10" font-weight="700" text-anchor="middle">B</text>
+        <text x="435" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">同字母处接续</text>
+        <text x="28" y="747" fill="#404040" font-size="14" font-weight="400" text-anchor="start">每段自上而下，左段 B 接右段 B。A 表示办卡或续费后重新验卡。</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>业务流程图3　采购验收入库</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #F2F2F2;
+      --color-ink: #404040;
+      --font-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+    }
+    .frame { max-width: 1612px; width: 100%; margin-inline: auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .diagram-container:focus-visible { outline: 2px solid #0B4189; outline-offset: -2px; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    svg { width: 100%; min-width: 1612px; height: auto; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1 id="page-title" class="visually-hidden">业务流程图3　采购验收入库</h1>
+
+    <div class="diagram-container" role="region" tabindex="0" aria-labelledby="page-title">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1612 768" role="img" aria-labelledby="business-flow-3-title business-flow-3-desc">
+        <title id="business-flow-3-title">业务流程图3　采购验收入库</title>
+        <desc id="business-flow-3-desc">业务流程图3　采购验收入库。左段和右段分别从上至下，B 连接两个阶段，泳道表明每个动作或结果所对应的角色。</desc>
+        <defs>
+          <marker id="business-flow-3-gray" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 10 4 L 0 8 Z" fill="#666666" />
+          </marker>
+          <marker id="business-flow-3-blue" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 10 4 L 0 8 Z" fill="#0B4189" />
+          </marker>
+        </defs>
+        <rect width="1612" height="768" fill="#F2F2F2" />
+        <g data-panel="前段">
+          <rect x="28" y="24" width="188" height="666" fill="#F6F6F6" />
+          <rect x="28" y="24" width="188" height="58" fill="#E3EAF3" />
+          <text x="122" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">库存系统</text>
+          <rect x="216" y="24" width="188" height="666" fill="#EDF0F4" />
+          <rect x="216" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="216" y1="24" x2="216" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="310" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">采购员</text>
+          <rect x="404" y="24" width="188" height="666" fill="#F6F6F6" />
+          <rect x="404" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="404" y1="24" x2="404" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="498" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">供应商</text>
+          <rect x="592" y="24" width="188" height="666" fill="#EDF0F4" />
+          <rect x="592" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="592" y1="24" x2="592" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="686" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">收货验收员</text>
+          <rect x="28" y="24" width="752" height="666" rx="4" fill="none" stroke="#BBC9D9" stroke-width="1.2" />
+          <line x1="28" y1="82" x2="780" y2="82" stroke="#BBC9D9" stroke-width="1" />
+        </g>
+        <g data-panel="后段">
+          <rect x="832" y="24" width="188" height="666" fill="#F6F6F6" />
+          <rect x="832" y="24" width="188" height="58" fill="#E3EAF3" />
+          <text x="926" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">库存系统</text>
+          <rect x="1020" y="24" width="188" height="666" fill="#EDF0F4" />
+          <rect x="1020" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="1020" y1="24" x2="1020" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="1114" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">采购员</text>
+          <rect x="1208" y="24" width="188" height="666" fill="#F6F6F6" />
+          <rect x="1208" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="1208" y1="24" x2="1208" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="1302" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">供应商</text>
+          <rect x="1396" y="24" width="188" height="666" fill="#EDF0F4" />
+          <rect x="1396" y="24" width="188" height="58" fill="#E3EAF3" />
+          <line x1="1396" y1="24" x2="1396" y2="690" stroke="#BBC9D9" stroke-width="1" />
+          <text x="1490" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">收货验收员</text>
+          <rect x="832" y="24" width="752" height="666" rx="4" fill="none" stroke="#BBC9D9" stroke-width="1.2" />
+          <line x1="832" y1="82" x2="1584" y2="82" stroke="#BBC9D9" stroke-width="1" />
+        </g>
+        <g data-from="1" data-to="2" data-label="">
+          <title>可售量低于补货阈值 → 生成补货提醒</title>
+          <path d="M 122 199 V 236" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="2" data-to="3" data-label="">
+          <title>生成补货提醒 → 查看提醒，创建采购单</title>
+          <path d="M 122 284 V 294.5 Q 122 302.5 130 302.5 H 302 Q 310 302.5 310 310.5 V 321" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="3" data-to="4" data-label="">
+          <title>查看提醒，创建采购单 → 资质有效？</title>
+          <path d="M 310 375 V 406" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="4" data-to="5" data-label="否">
+          <title>否：资质有效？ → 结束：暂停合作</title>
+          <path d="M 392 436 H 416" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="4" data-to="6" data-label="是">
+          <title>是：资质有效？ → 发送采购单</title>
+          <path d="M 310 466 V 500" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-blue)" />
+        </g>
+        <g data-from="6" data-to="7" data-label="">
+          <title>发送采购单 → 按单交货，出示批次与随货凭证</title>
+          <path d="M 310 548 V 559 Q 310 567 318 567 H 490 Q 498 567 498 575 V 586" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="7" data-to="8" data-label="" data-connector="B">
+          <title>按单交货，出示批次与随货凭证 → 核对采购单与凭证，抽检</title>
+          <path d="M 498 638 V 658" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+          <path d="M 1490 117 V 146" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="8" data-to="9" data-label="">
+          <title>核对采购单与凭证，抽检 → 验收合格？</title>
+          <path d="M 1490 198 V 230" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="9" data-to="10" data-label="否">
+          <title>否：验收合格？ → 结束：拒收或退货并记录</title>
+          <path d="M 1408 260 H 1384" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="9" data-to="11" data-label="是">
+          <title>是：验收合格？ → 登记实收数量、批次、存储条件与地点</title>
+          <path d="M 1490 290 V 310" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-blue)" />
+        </g>
+        <g data-from="11" data-to="12" data-label="">
+          <title>登记实收数量、批次、存储条件与地点 → 建批次档案与库存，写入库流水</title>
+          <path d="M 1490 386 V 392 Q 1490 398 1484 398 H 932 Q 926 398 926 404 V 410" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="12" data-to="13" data-label="">
+          <title>建批次档案与库存，写入库流水 → 可售量更新，补货提醒解除</title>
+          <path d="M 926 462 V 497" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <g data-from="13" data-to="14" data-label="">
+          <title>可售量更新，补货提醒解除 → 入库完成</title>
+          <path d="M 926 551 V 588" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-3-gray)" />
+        </g>
+        <rect x="393" y="408" width="22" height="20" rx="2" fill="#EDF0F4" />
+        <text x="404" y="422.8" fill="#404040" font-size="14" font-weight="700" text-anchor="middle">否</text>
+        <rect x="320" y="466" width="22" height="20" rx="2" fill="#EDF0F4" />
+        <text x="331" y="480.8" fill="#0B4189" font-size="14" font-weight="700" text-anchor="middle">是</text>
+        <rect x="1385" y="232" width="22" height="20" rx="2" fill="#EDF0F4" />
+        <text x="1396" y="246.8" fill="#404040" font-size="14" font-weight="700" text-anchor="middle">否</text>
+        <rect x="1500" y="290" width="22" height="20" rx="2" fill="#EDF0F4" />
+        <text x="1511" y="304.8" fill="#0B4189" font-size="14" font-weight="700" text-anchor="middle">是</text>
+        <g data-id="1" data-role-index="0" data-kind="start">
+          <title>可售量低于补货阈值</title>
+          <rect x="40" y="145" width="164" height="54" rx="27" fill="#0B4189" />
+          <text x="122" y="167.12" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">可售量低于</text>
+          <text x="122" y="189.12" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">补货阈值</text>
+        </g>
+        <g data-id="2" data-role-index="0" data-kind="step">
+          <title>生成补货提醒</title>
+          <rect x="40" y="236" width="164" height="48" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="122" y="266.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">生成补货提醒</text>
+        </g>
+        <g data-id="3" data-role-index="1" data-kind="step">
+          <title>查看提醒，创建采购单</title>
+          <rect x="228" y="321" width="164" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="310" y="343.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">查看提醒，</text>
+          <text x="310" y="365.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">创建采购单</text>
+        </g>
+        <g data-id="4" data-role-index="1" data-kind="decision">
+          <title>资质有效？</title>
+          <path d="M 310.0 406.0 L 392.0 436 L 310.0 466.0 L 228.0 436 Z" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.6" />
+          <text x="310" y="441.76" fill="#0B4189" font-size="16" font-weight="700" text-anchor="middle">资质有效？</text>
+        </g>
+        <g data-id="5" data-role-index="2" data-kind="exception">
+          <title>结束：暂停合作</title>
+          <rect x="416" y="412" width="164" height="48" rx="7" fill="#E3E7EC" stroke="#666666" stroke-width="1.35" />
+          <text x="498" y="442.12" fill="#3B4D61" font-size="17" font-weight="400" text-anchor="middle">结束：暂停合作</text>
+        </g>
+        <g data-id="6" data-role-index="1" data-kind="step">
+          <title>发送采购单</title>
+          <rect x="228" y="500" width="164" height="48" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="310" y="530.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">发送采购单</text>
+        </g>
+        <g data-id="7" data-role-index="2" data-kind="step">
+          <title>按单交货，出示批次与随货凭证</title>
+          <rect x="416" y="586" width="164" height="52" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="498" y="607.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">按单交货，</text>
+          <text x="498" y="628.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">出示批次与随货凭证</text>
+        </g>
+        <g data-id="8" data-role-index="3" data-kind="step">
+          <title>核对采购单与凭证，抽检</title>
+          <rect x="1408" y="146" width="164" height="52" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1490" y="167.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">核对采购单与凭证，</text>
+          <text x="1490" y="188.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">抽检</text>
+        </g>
+        <g data-id="9" data-role-index="3" data-kind="decision">
+          <title>验收合格？</title>
+          <path d="M 1490.0 230.0 L 1572.0 260 L 1490.0 290.0 L 1408.0 260 Z" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.6" />
+          <text x="1490" y="265.76" fill="#0B4189" font-size="16" font-weight="700" text-anchor="middle">验收合格？</text>
+        </g>
+        <g data-id="10" data-role-index="2" data-kind="exception">
+          <title>结束：拒收或退货并记录</title>
+          <rect x="1220" y="233" width="164" height="54" rx="7" fill="#E3E7EC" stroke="#666666" stroke-width="1.35" />
+          <text x="1302" y="255.12" fill="#3B4D61" font-size="17" font-weight="400" text-anchor="middle">结束：拒收</text>
+          <text x="1302" y="277.12" fill="#3B4D61" font-size="17" font-weight="400" text-anchor="middle">或退货并记录</text>
+        </g>
+        <g data-id="11" data-role-index="3" data-kind="step">
+          <title>登记实收数量、批次、存储条件与地点</title>
+          <rect x="1408" y="310" width="164" height="76" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1490" y="332.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">登记实收数量、</text>
+          <text x="1490" y="354.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">批次、存储条件</text>
+          <text x="1490" y="376.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">与地点</text>
+        </g>
+        <g data-id="12" data-role-index="0" data-kind="step">
+          <title>建批次档案与库存，写入库流水</title>
+          <rect x="844" y="410" width="164" height="52" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="926" y="431.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">建批次档案与库存，</text>
+          <text x="926" y="452.26" fill="#404040" font-size="16" font-weight="400" text-anchor="middle">写入库流水</text>
+        </g>
+        <g data-id="13" data-role-index="0" data-kind="step">
+          <title>可售量更新，补货提醒解除</title>
+          <rect x="844" y="497" width="164" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="926" y="519.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">可售量更新，</text>
+          <text x="926" y="541.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">补货提醒解除</text>
+        </g>
+        <g data-id="14" data-role-index="0" data-kind="end">
+          <title>入库完成</title>
+          <rect x="844" y="588" width="164" height="48" rx="24" fill="#0B4189" />
+          <text x="926" y="618.12" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">入库完成</text>
+        </g>
+        <g data-connector="B" data-direction="out">
+          <circle cx="498" cy="670" r="12" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.6" />
+          <text x="498" y="674.8" fill="#0B4189" font-size="13" font-weight="700" text-anchor="middle">B</text>
+        </g>
+        <g data-connector="B" data-direction="in">
+          <circle cx="1490" cy="105" r="12" fill="#0B4189" stroke="#0B4189" stroke-width="1.6" />
+          <text x="1490" y="109.8" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">B</text>
+        </g>
+        <rect x="28" y="706" width="28" height="16" rx="8" fill="#0B4189" stroke="#0B4189" />
+        <text x="66" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">开始 / 结束</text>
+        <rect x="161" y="706" width="28" height="16" rx="3" fill="#F2F2F2" stroke="#0B4189" />
+        <text x="199" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">处理步骤</text>
+        <path d="M 279 714 L 293 706 L 307 714 L 293 722 Z" fill="#E3EAF3" stroke="#0B4189" />
+        <text x="317" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">判断条件</text>
+        <rect x="397" y="706" width="28" height="16" rx="3" fill="#E3E7EC" stroke="#666666" />
+        <text x="435" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">异常 / 提前结束</text>
+        <circle cx="571" cy="714" r="9" fill="#F2F2F2" stroke="#0B4189" />
+        <text x="571" y="718" fill="#0B4189" font-size="10" font-weight="700" text-anchor="middle">B</text>
+        <text x="596" y="719" fill="#404040" font-size="14" font-weight="400" text-anchor="start">同字母处接续</text>
+        <text x="28" y="747" fill="#404040" font-size="14" font-weight="400" text-anchor="start">每段自上而下，左段 B 接右段 B。存储条件指常温、冷藏、冷冻三类。供应商与生产厂商分别登记，便于追溯。</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

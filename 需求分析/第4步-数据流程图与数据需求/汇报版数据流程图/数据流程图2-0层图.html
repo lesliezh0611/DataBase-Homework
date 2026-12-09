@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>图 2　六个加工与共享存储</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #F2F2F2;
+      --color-ink: #404040;
+      --font-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+    }
+    .frame { max-width: 2212px; width: 100%; margin-inline: auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .diagram-container:focus-visible { outline: 2px solid #0B4189; outline-offset: -2px; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    svg { width: 100%; min-width: 2212px; height: auto; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1 id="page-title" class="visually-hidden">图 2　六个加工与共享存储</h1>
+
+    <div class="diagram-container" role="region" tabindex="0" aria-labelledby="page-title">
+      <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="dfd-2-title dfd-2-desc" viewBox="24 220 2212 1924">
+        <title id="dfd-2-title">图 2　六个加工与共享存储</title>
+        <desc id="dfd-2-desc">图 2　六个加工与共享存储，展示相关的业务主体、数据加工、数据存储和各方之间的数据交换。</desc>
+        <defs>
+          <marker id="dfd-2-in" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#666666" />
+          </marker>
+          <marker id="legend-in" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#666666" />
+          </marker>
+          <marker id="dfd-2-out" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#0B4189" />
+          </marker>
+          <marker id="legend-out" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#0B4189" />
+          </marker>
+          <marker id="dfd-2-read" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#666666" />
+          </marker>
+          <marker id="dfd-2-write" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#0B4189" />
+          </marker>
+          <marker id="dfd-2-inner" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#304E75" />
+          </marker>
+          <marker id="dfd-2-handoff" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#304E75" />
+          </marker>
+          <marker id="legend-handoff" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#304E75" />
+          </marker>
+        </defs>
+        <rect x="24" y="220" width="2212" height="1924" fill="#F2F2F2" />
+        <g data-from="E1" data-to="1">
+          <title>办卡、续费申请</title>
+          <path d="M 272.5 275.5 H 804 Q 812 275.5 812 283.5 V 311 Q 812 319 820 319 H 1002.51" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="1" data-to="E1">
+          <title>办卡、续费结果</title>
+          <path d="M 985 345 H 824 Q 816 345 816 337 V 327.5 Q 816 319.5 808 319.5 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="1" data-to="E2">
+          <title>验卡结果</title>
+          <path d="M 1025 383 H 848 Q 840 383 840 391 V 407 Q 840 415 832 415 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E2" data-to="1">
+          <title>验卡请求</title>
+          <path d="M 272.5 392.5 H 804 Q 812 392.5 812 384.5 V 379 Q 812 371 820 371 H 1002.51" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="E2a" data-to="2">
+          <title>成交数据、实际销售批次</title>
+          <path d="M 272.5 632 H 799.5 Q 804 632 804 636.5 Q 804 641 808.5 641 H 989.2" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="2" data-to="E2a">
+          <title>会员价、订单凭证</title>
+          <path d="M 989.2 667 H 824.5 Q 820 667 820 671.5 Q 820 676 815.5 676 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E1a" data-to="3">
+          <title>下单（含身份信息）、支付、取消请求</title>
+          <path d="M 272.5 858 H 686 A 8 8 0 0 1 702 858 H 884 Q 892 858 892 866 V 916.72 Q 892 924.72 900 924.72 H 1026.04" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 272.5 858 H 686 A 8 8 0 0 1 702 858 H 884 Q 892 858 892 866 V 916.72 Q 892 924.72 900 924.72 H 1026.04" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="3" data-to="E1a">
+          <title>订单与配送结果（含会员专属商品提示）</title>
+          <path d="M 998.49 940.03 H 832 Q 824 940.03 824 932.03 V 910 Q 824 902 816 902 H 702 A 8 8 0 0 0 686 902 H 272.5" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 998.49 940.03 H 832 Q 824 940.03 824 932.03 V 910 Q 824 902 816 902 H 702 A 8 8 0 0 0 686 902 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E3" data-to="3">
+          <title>承接确认、拣货批次、出库确认</title>
+          <path d="M 272.5 941 H 686 A 8 8 0 0 1 702 941 H 796.83 Q 804 941 804 948.17 Q 804 955.34 811.17 955.34 H 986.44" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 272.5 941 H 686 A 8 8 0 0 1 702 941 H 796.83 Q 804 941 804 948.17 Q 804 955.34 811.17 955.34 H 986.44" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="3" data-to="E3">
+          <title>选仓与预占结果、拣货任务</title>
+          <path d="M 986.44 970.66 H 763.17 Q 756 970.66 756 977.83 Q 756 985 748.83 985 H 702 A 8 8 0 0 0 686 985 H 272.5" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 986.44 970.66 H 763.17 Q 756 970.66 756 977.83 Q 756 985 748.83 985 H 702 A 8 8 0 0 0 686 985 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E4" data-to="3">
+          <title>送达确认</title>
+          <path d="M 272.5 1024 H 686 A 8 8 0 0 1 702 1024 H 800 Q 808 1024 808 1016 V 993.97 Q 808 985.97 816 985.97 H 998.49" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 272.5 1024 H 686 A 8 8 0 0 1 702 1024 H 800 Q 808 1024 808 1016 V 993.97 Q 808 985.97 816 985.97 H 998.49" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="3" data-to="E4">
+          <title>配送单</title>
+          <path d="M 1026.04 1001.28 H 848 Q 840 1001.28 840 1009.28 V 1060 Q 840 1068 832 1068 H 702 A 8 8 0 0 0 686 1068 H 272.5" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1026.04 1001.28 H 848 Q 840 1001.28 840 1009.28 V 1060 Q 840 1068 832 1068 H 702 A 8 8 0 0 0 686 1068 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E5" data-to="4">
+          <title>资质资料、交货与随附凭证</title>
+          <path d="M 272.5 1202.5 H 686 A 8 8 0 0 1 702 1202.5 H 784 A 8 8 0 0 1 800 1202.5 H 816 Q 824 1202.5 824 1210.5 V 1225.72 Q 824 1233.72 832 1233.72 H 875 A 8 8 0 0 1 891 1233.72 H 1026.04" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 272.5 1202.5 H 686 A 8 8 0 0 1 702 1202.5 H 784 A 8 8 0 0 1 800 1202.5 H 816 Q 824 1202.5 824 1210.5 V 1225.72 Q 824 1233.72 832 1233.72 H 875 A 8 8 0 0 1 891 1233.72 H 1026.04" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="4" data-to="E5">
+          <title>采购单、验收结果</title>
+          <path d="M 989.04 1259.24 H 891 A 8 8 0 0 0 875 1259.24 H 826.37 Q 820 1259.24 820 1252.87 Q 820 1246.5 813.63 1246.5 H 800 A 8 8 0 0 0 784 1246.5 H 702 A 8 8 0 0 0 686 1246.5 H 272.5" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 989.04 1259.24 H 891 A 8 8 0 0 0 875 1259.24 H 826.37 Q 820 1259.24 820 1252.87 Q 820 1246.5 813.63 1246.5 H 800 A 8 8 0 0 0 784 1246.5 H 702 A 8 8 0 0 0 686 1246.5 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E6" data-to="4">
+          <title>采购与验收记录</title>
+          <path d="M 272.5 1297.5 H 686 A 8 8 0 0 1 702 1297.5 H 797.63 Q 804 1297.5 804 1291.13 Q 804 1284.76 810.37 1284.76 H 875 A 8 8 0 0 1 891 1284.76 H 989.04" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 272.5 1297.5 H 686 A 8 8 0 0 1 702 1297.5 H 797.63 Q 804 1297.5 804 1291.13 Q 804 1284.76 810.37 1284.76 H 875 A 8 8 0 0 1 891 1284.76 H 989.04" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="4" data-to="E6">
+          <title>补货提醒</title>
+          <path d="M 1026.04 1310.28 H 891 A 8 8 0 0 0 875 1310.28 H 848 Q 840 1310.28 840 1318.28 V 1333.5 Q 840 1341.5 832 1341.5 H 800 A 8 8 0 0 0 784 1341.5 H 702 A 8 8 0 0 0 686 1341.5 H 272.5" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1026.04 1310.28 H 891 A 8 8 0 0 0 875 1310.28 H 848 Q 840 1310.28 840 1318.28 V 1333.5 Q 840 1341.5 832 1341.5 H 800 A 8 8 0 0 0 784 1341.5 H 702 A 8 8 0 0 0 686 1341.5 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="5" data-to="E2b">
+          <title>门店库存与可售量结果</title>
+          <path d="M 989.2 1568 H 828 Q 820 1568 820 1560 V 1541.5 Q 820 1533.5 812 1533.5 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E6i" data-to="5">
+          <title>盘点单、报损单</title>
+          <path d="M 272.5 1628.5 H 796 Q 804 1628.5 804 1620.5 V 1602 Q 804 1594 812 1594 H 989.2" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="E1b" data-to="6">
+          <title>退货申请</title>
+          <path d="M 272.5 1786 H 744 Q 752 1786 752 1794 V 1822 A 8 8 0 0 0 752 1838 V 1843.72 Q 752 1851.72 760 1851.72 H 816 A 8 8 0 0 1 832 1851.72 H 1026.04" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 272.5 1786 H 744 Q 752 1786 752 1794 V 1822 A 8 8 0 0 0 752 1838 V 1843.72 Q 752 1851.72 760 1851.72 H 816 A 8 8 0 0 1 832 1851.72 H 1026.04" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="6" data-to="E1b">
+          <title>退款结果</title>
+          <path d="M 994.24 1870.86 H 832 Q 824 1870.86 824 1862.86 V 1838 Q 824 1830 816 1830 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E2c" data-to="6">
+          <title>现场查验结果</title>
+          <path d="M 272.5 1868 H 796 Q 804 1868 804 1876 V 1882 Q 804 1890 812 1890 H 985" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="6" data-to="E2c">
+          <title>退货与退款结果</title>
+          <path d="M 994.24 1909.14 H 825.43 Q 824 1909.14 824 1910.57 H 824 Q 824 1912 822.57 1912 H 272.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-out)" />
+        </g>
+        <g data-from="E6b" data-to="6">
+          <title>审核结果</title>
+          <path d="M 272.5 1972 H 816 Q 824 1972 824 1964 V 1936.28 Q 824 1928.28 832 1928.28 H 1026.04" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-in)" />
+        </g>
+        <g data-from="1" data-to="2">
+          <title>验卡结果</title>
+          <path d="M 1092 399.3 V 419 Q 1092 427 1084 427 H 858 Q 850 427 850 435 V 564 Q 850 572 858 572 H 1086 Q 1094 572 1094 580 V 599.44" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-2-handoff)" />
+        </g>
+        <g data-from="2" data-to="5">
+          <title>结账扣减指令（门店地点、订单号、批次、数量）</title>
+          <path d="M 1120 711.03 V 752 Q 1120 760 1112 760 H 702 Q 694 760 694 768 V 1465 Q 694 1473 702 1473 H 784 A 8 8 0 0 1 800 1473 H 936 A 8 8 0 0 1 952 1473 H 1060 Q 1068 1473 1068 1481 V 1530.67" fill="none" stroke="#F2F2F2" stroke-width="6.5" stroke-linejoin="round" />
+          <path d="M 1120 711.03 V 752 Q 1120 760 1112 760 H 702 Q 694 760 694 768 V 1465 Q 694 1473 702 1473 H 784 A 8 8 0 0 1 800 1473 H 936 A 8 8 0 0 1 952 1473 H 1060 Q 1068 1473 1068 1481 V 1530.67" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-2-handoff)" />
+        </g>
+        <g data-from="3" data-to="5">
+          <title>预占、释放、出库指令（履约仓、订单号、批次、数量）</title>
+          <path d="M 1075 1014.66 V 1117 Q 1075 1125 1067 1125 H 800 Q 792 1125 792 1133 V 1289.5 A 8 8 0 0 0 792 1305.5 V 1493 Q 792 1501 800 1501 H 936 A 8 8 0 0 1 952 1501 H 1060 A 8 8 0 0 1 1076 1501 H 1142 Q 1150 1501 1150 1509 V 1523" fill="none" stroke="#F2F2F2" stroke-width="6.5" stroke-linejoin="round" />
+          <path d="M 1075 1014.66 V 1117 Q 1075 1125 1067 1125 H 800 Q 792 1125 792 1133 V 1289.5 A 8 8 0 0 0 792 1305.5 V 1493 Q 792 1501 800 1501 H 936 A 8 8 0 0 1 952 1501 H 1060 A 8 8 0 0 1 1076 1501 H 1142 Q 1150 1501 1150 1509 V 1523" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-2-handoff)" />
+        </g>
+        <g data-from="5" data-to="3">
+          <title>可售量与预占结果（履约仓、批次）</title>
+          <path d="M 1221 1528.64 V 1469 Q 1221 1461 1213 1461 H 952 A 8 8 0 0 0 936 1461 H 891 Q 883 1461 883 1453 V 1176 Q 883 1168 891 1168 H 1191 Q 1199 1168 1199 1160 V 1018.38" fill="none" stroke="#F2F2F2" stroke-width="6.5" stroke-linejoin="round" />
+          <path d="M 1221 1528.64 V 1469 Q 1221 1461 1213 1461 H 952 A 8 8 0 0 0 936 1461 H 891 Q 883 1461 883 1453 V 1176 Q 883 1168 891 1168 H 1191 Q 1199 1168 1199 1160 V 1018.38" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-2-handoff)" />
+        </g>
+        <g data-from="4" data-to="5">
+          <title>入库指令（收货地点、批次、数量）</title>
+          <path d="M 1126 1329.38 V 1396 Q 1126 1404 1118 1404 H 952 Q 944 1404 944 1412 V 1505 Q 944 1513 952 1513 H 1060 A 8 8 0 0 1 1076 1513 H 1142 A 8 8 0 0 1 1158 1513 H 1215.01 Q 1223 1513 1223 1520.99 V 1528.99" fill="none" stroke="#F2F2F2" stroke-width="6.5" stroke-linejoin="round" />
+          <path d="M 1126 1329.38 V 1396 Q 1126 1404 1118 1404 H 952 Q 944 1404 944 1412 V 1505 Q 944 1513 952 1513 H 1060 A 8 8 0 0 1 1076 1513 H 1142 A 8 8 0 0 1 1158 1513 H 1215.01 Q 1223 1513 1223 1520.99 V 1528.99" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-2-handoff)" />
+        </g>
+        <g data-from="6" data-to="5">
+          <title>退货入库、报损指令（退回地点、批次、数量、处置方式）</title>
+          <path d="M 1115 1833.32 V 1800 Q 1115 1792 1107 1792 H 816 Q 808 1792 808 1784 V 1672 Q 808 1664 816 1664 H 1106 Q 1114 1664 1114 1656 V 1637.6" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-2-handoff)" />
+        </g>
+        <g data-from="D9" data-to="6">
+          <title>读取</title>
+          <path d="M 1870 973.35 H 1775.46 A 8 8 0 0 0 1759.46 973.35 H 1640.69 A 8 8 0 0 0 1624.69 973.35 H 1607 A 8 8 0 0 0 1591 973.35 H 1539.62 A 8 8 0 0 0 1523.62 973.35 H 1403.85 A 7 7 0 0 0 1389.85 973.35 H 1388 Q 1380 973.35 1380 981.35 V 984.39 A 8 8 0 0 0 1380 1000.39 V 1278.69 A 8 8 0 0 0 1380 1294.69 V 1573 A 8 8 0 0 0 1380 1589 V 1617.08 A 8 8 0 0 0 1380 1633.08 V 1855.55 A 8 8 0 0 0 1380 1871.55 V 1873.18 Q 1380 1881.18 1372 1881.18 H 1313.08" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 973.35 H 1775.46 A 8 8 0 0 0 1759.46 973.35 H 1640.69 A 8 8 0 0 0 1624.69 973.35 H 1607 A 8 8 0 0 0 1591 973.35 H 1539.62 A 8 8 0 0 0 1523.62 973.35 H 1403.85 A 7 7 0 0 0 1389.85 973.35 H 1388 Q 1380 973.35 1380 981.35 V 984.39 A 8 8 0 0 0 1380 1000.39 V 1278.69 A 8 8 0 0 0 1380 1294.69 V 1573 A 8 8 0 0 0 1380 1589 V 1617.08 A 8 8 0 0 0 1380 1633.08 V 1855.55 A 8 8 0 0 0 1380 1871.55 V 1873.18 Q 1380 1881.18 1372 1881.18 H 1313.08" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="2" data-to="D10">
+          <title>写入</title>
+          <path d="M 1257.24 698.08 H 1388.85 Q 1396.85 698.08 1396.85 706.08 V 1099.96 Q 1396.85 1107.96 1404.85 1107.96 H 1540.46 A 8 8 0 0 1 1556.46 1107.96 H 1591 A 8 8 0 0 1 1607 1107.96 H 1692.08 A 8 8 0 0 1 1708.08 1107.96 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1257.24 698.08 H 1388.85 Q 1396.85 698.08 1396.85 706.08 V 1099.96 Q 1396.85 1107.96 1404.85 1107.96 H 1540.46 A 8 8 0 0 1 1556.46 1107.96 H 1591 A 8 8 0 0 1 1607 1107.96 H 1692.08 A 8 8 0 0 1 1708.08 1107.96 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="6" data-to="D14">
+          <title>写入</title>
+          <path d="M 1257.24 1934.08 H 1409.15 Q 1413.69 1934.08 1413.69 1929.54 Q 1413.69 1925 1418.23 1925 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="2" data-to="D9">
+          <title>写入</title>
+          <path d="M 1302.62 676.04 H 1422.54 Q 1430.54 676.04 1430.54 684.04 V 935.96 Q 1430.54 943.96 1438.54 943.96 H 1506.77 A 8 8 0 0 1 1522.77 943.96 H 1574.15 A 8 8 0 0 1 1590.15 943.96 H 1592 A 7 7 0 0 1 1606 943.96 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1302.62 676.04 H 1422.54 Q 1430.54 676.04 1430.54 684.04 V 935.96 Q 1430.54 943.96 1438.54 943.96 H 1506.77 A 8 8 0 0 1 1522.77 943.96 H 1574.15 A 8 8 0 0 1 1590.15 943.96 H 1592 A 7 7 0 0 1 1606 943.96 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="D1" data-to="3">
+          <title>读取</title>
+          <path d="M 1870 344.04 H 1690.23 A 7 7 0 0 0 1676.23 344.04 H 1674.38 A 8 8 0 0 0 1658.38 344.04 H 1455.38 Q 1447.38 344.04 1447.38 352.04 V 381.08 A 8 8 0 0 0 1447.38 397.08 V 646 A 8 8 0 0 0 1447.38 662 V 910.92 Q 1447.38 918.92 1439.38 918.92 H 1437.54 A 7 7 0 0 0 1423.54 918.92 H 1404.85 A 8 8 0 0 0 1388.85 918.92 H 1257.24" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 344.04 H 1690.23 A 7 7 0 0 0 1676.23 344.04 H 1674.38 A 8 8 0 0 0 1658.38 344.04 H 1455.38 Q 1447.38 344.04 1447.38 352.04 V 381.08 A 8 8 0 0 0 1447.38 397.08 V 646 A 8 8 0 0 0 1447.38 662 V 910.92 Q 1447.38 918.92 1439.38 918.92 H 1437.54 A 7 7 0 0 0 1423.54 918.92 H 1404.85 A 8 8 0 0 0 1388.85 918.92 H 1257.24" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="D3" data-to="2">
+          <title>读取</title>
+          <path d="M 1870 457.96 H 1691.23 A 8 8 0 0 0 1675.23 457.96 H 1472.23 Q 1464.23 457.96 1464.23 465.96 V 623.96 Q 1464.23 631.96 1456.23 631.96 H 1454.38 A 7 7 0 0 0 1440.38 631.96 H 1302.62" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 457.96 H 1691.23 A 8 8 0 0 0 1675.23 457.96 H 1472.23 Q 1464.23 457.96 1464.23 465.96 V 623.96 Q 1464.23 631.96 1456.23 631.96 H 1454.38 A 7 7 0 0 0 1440.38 631.96 H 1302.62" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="4" data-to="D13">
+          <title>写入</title>
+          <path d="M 1309.62 1286.69 H 1473.08 Q 1481.08 1286.69 1481.08 1294.69 V 1442 Q 1481.08 1450 1489.08 1450 H 1591 A 8 8 0 0 1 1607 1450 H 1692.08 A 8 8 0 0 1 1708.08 1450 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1309.62 1286.69 H 1473.08 Q 1481.08 1286.69 1481.08 1294.69 V 1442 Q 1481.08 1450 1489.08 1450 H 1591 A 8 8 0 0 1 1607 1450 H 1692.08 A 8 8 0 0 1 1708.08 1450 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="D3" data-to="3">
+          <title>读取</title>
+          <path d="M 1870 480 H 1691.23 A 8 8 0 0 0 1675.23 480 H 1505.92 Q 1497.92 480 1497.92 488 V 646 A 8 8 0 0 0 1497.92 662 V 925.61 Q 1497.92 933.61 1489.92 933.61 H 1438.54 A 8 8 0 0 0 1422.54 933.61 H 1404.85 A 8 8 0 0 0 1388.85 933.61 H 1292.25" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 480 H 1691.23 A 8 8 0 0 0 1675.23 480 H 1505.92 Q 1497.92 480 1497.92 488 V 646 A 8 8 0 0 0 1497.92 662 V 925.61 Q 1497.92 933.61 1489.92 933.61 H 1438.54 A 8 8 0 0 0 1422.54 933.61 H 1404.85 A 8 8 0 0 0 1388.85 933.61 H 1292.25" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="D4" data-to="3">
+          <title>读取</title>
+          <path d="M 1870 645 H 1538.62 A 7 7 0 0 0 1524.62 645 H 1522.77 Q 1514.77 645 1514.77 653 V 940.31 Q 1514.77 948.31 1506.77 948.31 H 1404.85 A 8 8 0 0 0 1388.85 948.31 H 1309.62" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 645 H 1538.62 A 7 7 0 0 0 1524.62 645 H 1522.77 Q 1514.77 645 1514.77 653 V 940.31 Q 1514.77 948.31 1506.77 948.31 H 1404.85 A 8 8 0 0 0 1388.85 948.31 H 1309.62" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="D3" data-to="4">
+          <title>读取</title>
+          <path d="M 1870 502.04 H 1691.23 A 8 8 0 0 0 1675.23 502.04 H 1539.62 Q 1531.62 502.04 1531.62 510.04 V 646 A 8 8 0 0 0 1531.62 662 V 935.96 A 8 8 0 0 0 1531.62 951.96 V 955 A 8 8 0 0 0 1531.62 971 V 972.69 A 5 5 0 0 0 1531.62 982.69 V 984.39 A 8 8 0 0 0 1531.62 1000.39 V 1099.96 A 8 8 0 0 0 1531.62 1115.96 V 1219.92 Q 1531.62 1227.92 1523.62 1227.92 H 1388 A 8 8 0 0 0 1372 1227.92 H 1257.24" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 502.04 H 1691.23 A 8 8 0 0 0 1675.23 502.04 H 1539.62 Q 1531.62 502.04 1531.62 510.04 V 646 A 8 8 0 0 0 1531.62 662 V 935.96 A 8 8 0 0 0 1531.62 951.96 V 955 A 8 8 0 0 0 1531.62 971 V 972.69 A 5 5 0 0 0 1531.62 982.69 V 984.39 A 8 8 0 0 0 1531.62 1000.39 V 1099.96 A 8 8 0 0 0 1531.62 1115.96 V 1219.92 Q 1531.62 1227.92 1523.62 1227.92 H 1388 A 8 8 0 0 0 1372 1227.92 H 1257.24" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="3" data-to="D10">
+          <title>写入</title>
+          <path d="M 1292.25 992.39 H 1388.85 A 8 8 0 0 1 1404.85 992.39 H 1540.46 Q 1548.46 992.39 1548.46 1000.39 V 1114.65 Q 1548.46 1122.65 1556.46 1122.65 H 1591 A 8 8 0 0 1 1607 1122.65 H 1692.08 A 8 8 0 0 1 1708.08 1122.65 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1292.25 992.39 H 1388.85 A 8 8 0 0 1 1404.85 992.39 H 1540.46 Q 1548.46 992.39 1548.46 1000.39 V 1114.65 Q 1548.46 1122.65 1556.46 1122.65 H 1591 A 8 8 0 0 1 1607 1122.65 H 1692.08 A 8 8 0 0 1 1708.08 1122.65 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="5" data-to="D6">
+          <title>写入</title>
+          <path d="M 1257.24 1625.08 H 1557.31 Q 1565.31 1625.08 1565.31 1633.08 V 1788.04 Q 1565.31 1796.04 1573.31 1796.04 H 1591 A 8 8 0 0 1 1607 1796.04 H 1692.08 A 8 8 0 0 1 1708.08 1796.04 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1257.24 1625.08 H 1557.31 Q 1565.31 1625.08 1565.31 1633.08 V 1788.04 Q 1565.31 1796.04 1573.31 1796.04 H 1591 A 8 8 0 0 1 1607 1796.04 H 1692.08 A 8 8 0 0 1 1708.08 1796.04 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="3" data-to="D8">
+          <title>写入</title>
+          <path d="M 1315 963 H 1388.85 A 8 8 0 0 1 1404.85 963 H 1574.15 Q 1582.15 963 1582.15 955 V 807.65 Q 1582.15 799.65 1590.15 799.65 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1315 963 H 1388.85 A 8 8 0 0 1 1404.85 963 H 1574.15 Q 1582.15 963 1582.15 955 V 807.65 Q 1582.15 799.65 1590.15 799.65 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="6" data-to="D8">
+          <title>写入</title>
+          <path d="M 1296.85 1863.55 H 1591 Q 1599 1863.55 1599 1855.55 V 837.04 Q 1599 829.04 1607 829.04 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="D10" data-to="6">
+          <title>读取</title>
+          <path d="M 1870 1152.04 H 1775.46 A 8 8 0 0 0 1759.46 1152.04 H 1741.77 A 8 8 0 0 0 1725.77 1152.04 H 1723.92 A 7 7 0 0 0 1709.92 1152.04 H 1708.08 A 8 8 0 0 0 1692.08 1152.04 H 1623.85 Q 1615.85 1152.04 1615.85 1160.04 V 1442 A 8 8 0 0 0 1615.85 1458 V 1573 A 8 8 0 0 0 1615.85 1589 V 1788.04 A 8 8 0 0 0 1615.85 1804.04 V 1890.82 A 8 8 0 0 0 1615.85 1906.82 V 1908.45 Q 1615.85 1916.45 1607.85 1916.45 H 1296.85" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 1152.04 H 1775.46 A 8 8 0 0 0 1759.46 1152.04 H 1741.77 A 8 8 0 0 0 1725.77 1152.04 H 1723.92 A 7 7 0 0 0 1709.92 1152.04 H 1708.08 A 8 8 0 0 0 1692.08 1152.04 H 1623.85 Q 1615.85 1152.04 1615.85 1160.04 V 1442 A 8 8 0 0 0 1615.85 1458 V 1573 A 8 8 0 0 0 1615.85 1589 V 1788.04 A 8 8 0 0 0 1615.85 1804.04 V 1890.82 A 8 8 0 0 0 1615.85 1906.82 V 1908.45 Q 1615.85 1916.45 1607.85 1916.45 H 1296.85" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="3" data-to="D9">
+          <title>写入</title>
+          <path d="M 1309.62 977.69 H 1372 A 8 8 0 0 1 1388 977.69 H 1389.85 A 7 7 0 0 1 1403.85 977.69 H 1591 A 8 8 0 0 1 1607 977.69 H 1624.69 Q 1632.69 977.69 1632.69 969.69 V 966.65 Q 1632.69 958.65 1640.69 958.65 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1309.62 977.69 H 1372 A 8 8 0 0 1 1388 977.69 H 1389.85 A 7 7 0 0 1 1403.85 977.69 H 1591 A 8 8 0 0 1 1607 977.69 H 1624.69 Q 1632.69 977.69 1632.69 969.69 V 966.65 Q 1632.69 958.65 1640.69 958.65 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="2" data-to="D8">
+          <title>写入</title>
+          <path d="M 1315 654 H 1506.77 A 8 8 0 0 1 1522.77 654 H 1641.54 Q 1649.54 654 1649.54 662 V 776.96 Q 1649.54 784.96 1657.54 784.96 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1315 654 H 1506.77 A 8 8 0 0 1 1522.77 654 H 1641.54 Q 1649.54 654 1649.54 662 V 776.96 Q 1649.54 784.96 1657.54 784.96 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="1" data-to="D1">
+          <title>写入</title>
+          <path d="M 1257.24 389.08 H 1658.38 Q 1666.38 389.08 1666.38 381.08 V 322.65 Q 1666.38 314.65 1674.38 314.65 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="D1" data-to="2">
+          <title>读取</title>
+          <path d="M 1870 329.35 H 1691.23 Q 1683.23 329.35 1683.23 337.35 V 601.92 Q 1683.23 609.92 1675.23 609.92 H 1539.62 A 8 8 0 0 0 1523.62 609.92 H 1505.92 A 8 8 0 0 0 1489.92 609.92 H 1471.23 A 7 7 0 0 0 1457.23 609.92 H 1455.38 A 8 8 0 0 0 1439.38 609.92 H 1257.24" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 329.35 H 1691.23 Q 1683.23 329.35 1683.23 337.35 V 601.92 Q 1683.23 609.92 1675.23 609.92 H 1539.62 A 8 8 0 0 0 1523.62 609.92 H 1505.92 A 8 8 0 0 0 1489.92 609.92 H 1471.23 A 7 7 0 0 0 1457.23 609.92 H 1455.38 A 8 8 0 0 0 1439.38 609.92 H 1257.24" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="6" data-to="D9">
+          <title>写入</title>
+          <path d="M 1313.08 1898.82 H 1692.08 Q 1700.08 1898.82 1700.08 1890.82 V 996.04 Q 1700.08 988.04 1708.08 988.04 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="D10" data-to="5">
+          <title>读取</title>
+          <path d="M 1870 1137.35 H 1775.46 A 8 8 0 0 0 1759.46 1137.35 H 1740.77 A 7 7 0 0 0 1726.77 1137.35 H 1724.92 Q 1716.92 1137.35 1716.92 1145.35 V 1442 A 8 8 0 0 0 1716.92 1458 V 1528.92 Q 1716.92 1536.92 1708.92 1536.92 H 1707.08 A 7 7 0 0 0 1693.08 1536.92 H 1622.85 A 7 7 0 0 0 1608.85 1536.92 H 1607 A 8 8 0 0 0 1591 1536.92 H 1388 A 8 8 0 0 0 1372 1536.92 H 1257.24" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 1137.35 H 1775.46 A 8 8 0 0 0 1759.46 1137.35 H 1740.77 A 7 7 0 0 0 1726.77 1137.35 H 1724.92 Q 1716.92 1137.35 1716.92 1145.35 V 1442 A 8 8 0 0 0 1716.92 1458 V 1528.92 Q 1716.92 1536.92 1708.92 1536.92 H 1707.08 A 7 7 0 0 0 1693.08 1536.92 H 1622.85 A 7 7 0 0 0 1608.85 1536.92 H 1607 A 8 8 0 0 0 1591 1536.92 H 1388 A 8 8 0 0 0 1372 1536.92 H 1257.24" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="D6" data-to="5">
+          <title>读取</title>
+          <path d="M 1870 1775 H 1775.46 A 8 8 0 0 0 1759.46 1775 H 1708.08 A 8 8 0 0 0 1692.08 1775 H 1658 Q 1650 1775 1650 1767 V 1613 Q 1650 1605 1642 1605 H 1622.85 A 7 7 0 0 0 1608.85 1605 H 1607 A 8 8 0 0 0 1591 1605 H 1388 A 8 8 0 0 0 1372 1605 H 1300" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 1775 H 1775.46 A 8 8 0 0 0 1759.46 1775 H 1708.08 A 8 8 0 0 0 1692.08 1775 H 1658 Q 1650 1775 1650 1767 V 1613 Q 1650 1605 1642 1605 H 1622.85 A 7 7 0 0 0 1608.85 1605 H 1607 A 8 8 0 0 0 1591 1605 H 1388 A 8 8 0 0 0 1372 1605 H 1300" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="D6" data-to="3">
+          <title>读取</title>
+          <path d="M 1870 1751.96 H 1775.46 A 8 8 0 0 0 1759.46 1751.96 H 1741.77 Q 1733.77 1751.96 1733.77 1743.96 V 1589 A 8 8 0 0 1 1733.77 1573 V 1458 A 8 8 0 0 1 1733.77 1442 V 1127.65 A 5 5 0 0 1 1733.77 1117.65 V 1115.96 A 8 8 0 0 1 1733.77 1099.96 V 1015.08 Q 1733.77 1007.08 1725.77 1007.08 H 1708.08 A 8 8 0 0 0 1692.08 1007.08 H 1607 A 8 8 0 0 0 1591 1007.08 H 1555.46 A 7 7 0 0 0 1541.46 1007.08 H 1539.62 A 8 8 0 0 0 1523.62 1007.08 H 1403.85 A 7 7 0 0 0 1389.85 1007.08 H 1388 A 8 8 0 0 0 1372 1007.08 H 1257.24" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 1751.96 H 1775.46 A 8 8 0 0 0 1759.46 1751.96 H 1741.77 Q 1733.77 1751.96 1733.77 1743.96 V 1589 A 8 8 0 0 1 1733.77 1573 V 1458 A 8 8 0 0 1 1733.77 1442 V 1127.65 A 5 5 0 0 1 1733.77 1117.65 V 1115.96 A 8 8 0 0 1 1733.77 1099.96 V 1015.08 Q 1733.77 1007.08 1725.77 1007.08 H 1708.08 A 8 8 0 0 0 1692.08 1007.08 H 1607 A 8 8 0 0 0 1591 1007.08 H 1555.46 A 7 7 0 0 0 1541.46 1007.08 H 1539.62 A 8 8 0 0 0 1523.62 1007.08 H 1403.85 A 7 7 0 0 0 1389.85 1007.08 H 1388 A 8 8 0 0 0 1372 1007.08 H 1257.24" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="5" data-to="D15">
+          <title>写入</title>
+          <path d="M 1315 1581 H 1591 A 8 8 0 0 1 1607 1581 H 1692.08 A 8 8 0 0 1 1708.08 1581 H 1742.62 Q 1750.62 1581 1750.62 1589 V 1628.04 Q 1750.62 1636.04 1758.62 1636.04 H 1870" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 1315 1581 H 1591 A 8 8 0 0 1 1607 1581 H 1692.08 A 8 8 0 0 1 1708.08 1581 H 1742.62 Q 1750.62 1581 1750.62 1589 V 1628.04 Q 1750.62 1636.04 1758.62 1636.04 H 1870" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-2-write)" />
+        </g>
+        <g data-from="D8" data-to="6">
+          <title>读取</title>
+          <path d="M 1870 814.35 H 1775.46 Q 1767.46 814.35 1767.46 822.35 V 824.04 A 5 5 0 0 0 1767.46 834.04 V 935.96 A 8 8 0 0 0 1767.46 951.96 V 953.65 A 5 5 0 0 0 1767.46 963.65 V 980.04 A 8 8 0 0 0 1767.46 996.04 V 1099.96 A 8 8 0 0 0 1767.46 1115.96 V 1117.65 A 5 5 0 0 0 1767.46 1127.65 V 1442 A 8 8 0 0 0 1767.46 1458 V 1628.04 A 8 8 0 0 0 1767.46 1644.04 V 1788.04 A 8 8 0 0 0 1767.46 1804.04 V 1837.92 Q 1767.46 1845.92 1759.46 1845.92 H 1708.08 A 8 8 0 0 0 1692.08 1845.92 H 1622.85 A 7 7 0 0 0 1608.85 1845.92 H 1607 A 8 8 0 0 0 1591 1845.92 H 1388 A 8 8 0 0 0 1372 1845.92 H 1257.24" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 814.35 H 1775.46 Q 1767.46 814.35 1767.46 822.35 V 824.04 A 5 5 0 0 0 1767.46 834.04 V 935.96 A 8 8 0 0 0 1767.46 951.96 V 953.65 A 5 5 0 0 0 1767.46 963.65 V 980.04 A 8 8 0 0 0 1767.46 996.04 V 1099.96 A 8 8 0 0 0 1767.46 1115.96 V 1117.65 A 5 5 0 0 0 1767.46 1127.65 V 1442 A 8 8 0 0 0 1767.46 1458 V 1628.04 A 8 8 0 0 0 1767.46 1644.04 V 1788.04 A 8 8 0 0 0 1767.46 1804.04 V 1837.92 Q 1767.46 1845.92 1759.46 1845.92 H 1708.08 A 8 8 0 0 0 1692.08 1845.92 H 1622.85 A 7 7 0 0 0 1608.85 1845.92 H 1607 A 8 8 0 0 0 1591 1845.92 H 1388 A 8 8 0 0 0 1372 1845.92 H 1257.24" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="D1" data-to="1">
+          <title>读取</title>
+          <path d="M 1870 299.96 H 1784.79 Q 1784.31 299.96 1784.31 300.44 Q 1784.31 300.92 1783.83 300.92 H 1257.24" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="D15" data-to="4">
+          <title>读取</title>
+          <path d="M 1870 1591.96 H 1809.15 Q 1801.15 1591.96 1801.15 1583.96 V 1458 A 8 8 0 0 1 1801.15 1442 V 1324.08 Q 1801.15 1316.08 1793.15 1316.08 H 1775.46 A 8 8 0 0 0 1759.46 1316.08 H 1741.77 A 8 8 0 0 0 1725.77 1316.08 H 1723.92 A 7 7 0 0 0 1709.92 1316.08 H 1708.08 A 8 8 0 0 0 1692.08 1316.08 H 1622.85 A 7 7 0 0 0 1608.85 1316.08 H 1607 A 8 8 0 0 0 1591 1316.08 H 1489.08 A 8 8 0 0 0 1473.08 1316.08 H 1388 A 8 8 0 0 0 1372 1316.08 H 1257.24" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 1591.96 H 1809.15 Q 1801.15 1591.96 1801.15 1583.96 V 1458 A 8 8 0 0 1 1801.15 1442 V 1324.08 Q 1801.15 1316.08 1793.15 1316.08 H 1775.46 A 8 8 0 0 0 1759.46 1316.08 H 1741.77 A 8 8 0 0 0 1725.77 1316.08 H 1723.92 A 7 7 0 0 0 1709.92 1316.08 H 1708.08 A 8 8 0 0 0 1692.08 1316.08 H 1622.85 A 7 7 0 0 0 1608.85 1316.08 H 1607 A 8 8 0 0 0 1591 1316.08 H 1489.08 A 8 8 0 0 0 1473.08 1316.08 H 1388 A 8 8 0 0 0 1372 1316.08 H 1257.24" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-from="D12" data-to="4">
+          <title>读取</title>
+          <path d="M 1870 1290 H 1826 Q 1818 1290 1818 1282 V 1265.31 Q 1818 1257.31 1810 1257.31 H 1775.46 A 8 8 0 0 0 1759.46 1257.31 H 1741.77 A 8 8 0 0 0 1725.77 1257.31 H 1723.92 A 7 7 0 0 0 1709.92 1257.31 H 1708.08 A 8 8 0 0 0 1692.08 1257.31 H 1622.85 A 7 7 0 0 0 1608.85 1257.31 H 1607 A 8 8 0 0 0 1591 1257.31 H 1388 A 8 8 0 0 0 1372 1257.31 H 1309.62" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1870 1290 H 1826 Q 1818 1290 1818 1282 V 1265.31 Q 1818 1257.31 1810 1257.31 H 1775.46 A 8 8 0 0 0 1759.46 1257.31 H 1741.77 A 8 8 0 0 0 1725.77 1257.31 H 1723.92 A 7 7 0 0 0 1709.92 1257.31 H 1708.08 A 8 8 0 0 0 1692.08 1257.31 H 1622.85 A 7 7 0 0 0 1608.85 1257.31 H 1607 A 8 8 0 0 0 1591 1257.31 H 1388 A 8 8 0 0 0 1372 1257.31 H 1309.62" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-2-read)" />
+        </g>
+        <g data-flow-label="办卡、续费申请">
+          <rect x="359" y="247.18" width="134" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="267.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">办卡、续费申请</text>
+        </g>
+        <g data-flow-label="办卡、续费结果">
+          <rect x="359" y="291.18" width="134" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="311.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">办卡、续费结果</text>
+        </g>
+        <g data-flow-label="验卡请求">
+          <rect x="386" y="364.18" width="80" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="384.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">验卡请求</text>
+        </g>
+        <g data-flow-label="成交数据、实际销售批次">
+          <rect x="323" y="603.68" width="206" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="624.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">成交数据、实际销售批次</text>
+        </g>
+        <g data-flow-label="会员价、订单凭证">
+          <rect x="350" y="647.68" width="152" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="668.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">会员价、订单凭证</text>
+        </g>
+        <g data-flow-label="下单（含身份信息）、支付、取消请求">
+          <rect x="286" y="831.88" width="280" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="426" y="850.48" text-anchor="middle" font-size="16" font-weight="normal" fill="#404040">下单（含身份信息）、支付、取消请求</text>
+        </g>
+        <g data-flow-label="订单与配送结果（含会员专属商品提示）">
+          <rect x="278" y="875.88" width="296" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="426" y="894.48" text-anchor="middle" font-size="16" font-weight="normal" fill="#0B4189">订单与配送结果（含会员专属商品提示）</text>
+        </g>
+        <g data-flow-label="承接确认、拣货批次、出库确认">
+          <rect x="296" y="912.68" width="260" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="933.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">承接确认、拣货批次、出库确认</text>
+        </g>
+        <g data-flow-label="选仓与预占结果、拣货任务">
+          <rect x="314" y="956.68" width="224" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="977.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">选仓与预占结果、拣货任务</text>
+        </g>
+        <g data-flow-label="送达确认">
+          <rect x="386" y="995.68" width="80" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1016.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">送达确认</text>
+        </g>
+        <g data-flow-label="配送单">
+          <rect x="395" y="1039.68" width="62" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1060.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">配送单</text>
+        </g>
+        <g data-flow-label="资质资料、交货与随附凭证">
+          <rect x="314" y="1174.18" width="224" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1194.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">资质资料、交货与随附凭证</text>
+        </g>
+        <g data-flow-label="采购单、验收结果">
+          <rect x="350" y="1218.18" width="152" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1238.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">采购单、验收结果</text>
+        </g>
+        <g data-flow-label="采购与验收记录">
+          <rect x="359" y="1269.18" width="134" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1289.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">采购与验收记录</text>
+        </g>
+        <g data-flow-label="补货提醒">
+          <rect x="386" y="1313.18" width="80" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1333.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">补货提醒</text>
+        </g>
+        <g data-flow-label="门店库存与可售量结果">
+          <rect x="332" y="1505.18" width="188" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1525.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">门店库存与可售量结果</text>
+        </g>
+        <g data-flow-label="盘点单、报损单">
+          <rect x="359" y="1600.18" width="134" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1620.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">盘点单、报损单</text>
+        </g>
+        <g data-flow-label="退货申请">
+          <rect x="386" y="1757.68" width="80" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1778.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">退货申请</text>
+        </g>
+        <g data-flow-label="退款结果">
+          <rect x="386" y="1801.68" width="80" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1822.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">退款结果</text>
+        </g>
+        <g data-flow-label="现场查验结果">
+          <rect x="368" y="1839.68" width="116" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1860.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">现场查验结果</text>
+        </g>
+        <g data-flow-label="退货与退款结果">
+          <rect x="359" y="1883.68" width="134" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1904.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">退货与退款结果</text>
+        </g>
+        <g data-flow-label="审核结果">
+          <rect x="386" y="1943.68" width="80" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="426" y="1964.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">审核结果</text>
+        </g>
+        <g data-flow-label="验卡结果">
+          <rect x="940" y="543.68" width="80" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="980" y="564.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#304E75">验卡结果</text>
+        </g>
+        <g data-flow-label="结账扣减指令">
+          <rect x="855" y="709.4" width="104" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="907" y="728" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">结账扣减指令</text>
+        </g>
+        <g data-flow-label="（门店地点、订单号、批次、数量）">
+          <rect x="775" y="729.4" width="264" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="907.0" y="748.0" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">（门店地点、订单号、批次、数量）</text>
+        </g>
+        <g data-flow-label="预占、释放、出库指令">
+          <rect x="836" y="1075.4" width="168" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="920" y="1094" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">预占、释放、出库指令</text>
+        </g>
+        <g data-flow-label="（履约仓、订单号、批次、数量）">
+          <rect x="796" y="1095.4" width="248" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="920.0" y="1114.0" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">（履约仓、订单号、批次、数量）</text>
+        </g>
+        <g data-flow-label="可售量与预占结果（履约仓、批次）">
+          <rect x="913" y="1171.4" width="264" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="1045" y="1190" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">可售量与预占结果（履约仓、批次）</text>
+        </g>
+        <g data-flow-label="入库指令">
+          <rect x="990" y="1353.4" width="72" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="1026" y="1372" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">入库指令</text>
+        </g>
+        <g data-flow-label="（收货地点、批次、数量）">
+          <rect x="926" y="1373.4" width="200" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="1026.0" y="1392.0" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">（收货地点、批次、数量）</text>
+        </g>
+        <g data-flow-label="退货入库、报损指令">
+          <rect x="888" y="1743.4" width="152" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="964" y="1762" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">退货入库、报损指令</text>
+        </g>
+        <g data-flow-label="（退回地点、批次、数量、处置方式）">
+          <rect x="824" y="1763.4" width="280" height="24.08" rx="2" fill="#F2F2F2" />
+          <text x="964.0" y="1782.0" text-anchor="middle" font-size="16" font-weight="normal" fill="#304E75">（退回地点、批次、数量、处置方式）</text>
+        </g>
+        <g data-flow-label="验卡结果">
+          <rect x="387" y="425.3" width="76" height="25.46" rx="2" fill="#F2F2F2" />
+          <text x="425" y="445" text-anchor="middle" font-size="17" font-weight="normal" fill="#0B4189">验卡结果</text>
+        </g>
+        <g data-id="1" data-kind="p">
+          <title>1 会籍与验卡</title>
+          <ellipse cx="1150" cy="345" rx="165.0" ry="58.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="1150" y="337.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">1</text>
+          <text x="1150" y="366.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">会籍与验卡</text>
+        </g>
+        <g data-id="2" data-kind="p">
+          <title>2 门店销售与批次登记</title>
+          <ellipse cx="1150" cy="654" rx="165.0" ry="58.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="1150" y="646.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">2</text>
+          <text x="1150" y="675.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">门店销售与批次登记</text>
+        </g>
+        <g data-id="3" data-kind="p">
+          <title>3 线上订单与履约</title>
+          <ellipse cx="1150" cy="963" rx="165.0" ry="58.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="1150" y="955.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">3</text>
+          <text x="1150" y="984.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">线上订单与履约</text>
+        </g>
+        <g data-id="4" data-kind="p">
+          <title>4 采购验收入库</title>
+          <ellipse cx="1150" cy="1272" rx="165.0" ry="58.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="1150" y="1264.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">4</text>
+          <text x="1150" y="1293.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">采购验收入库</text>
+        </g>
+        <g data-id="5" data-kind="p">
+          <title>5 库存记账</title>
+          <ellipse cx="1150" cy="1581" rx="165.0" ry="58.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="1150" y="1573.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">5</text>
+          <text x="1150" y="1602.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">库存记账</text>
+        </g>
+        <g data-id="6" data-kind="p">
+          <title>6 退货退款与处置</title>
+          <ellipse cx="1150" cy="1890" rx="165.0" ry="58.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="1150" y="1882.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">6</text>
+          <text x="1150" y="1911.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">退货退款与处置</text>
+        </g>
+        <g data-id="E1" data-kind="e">
+          <title>E1 顾客</title>
+          <rect x="47.5" y="260.5" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 260.5 H 93.5 V 334.5 H 55.5 Q 47.5 334.5 47.5 326.5 V 268.5 Q 47.5 260.5 55.5 260.5 Z" fill="#0B4189" />
+          <text x="70.5" y="303.5" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E1</text>
+          <text x="106.5" y="304.5" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">顾客</text>
+        </g>
+        <g data-id="E2" data-kind="e">
+          <title>E2 门店</title>
+          <rect x="47.5" y="355.5" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 355.5 H 93.5 V 429.5 H 55.5 Q 47.5 429.5 47.5 421.5 V 363.5 Q 47.5 355.5 55.5 355.5 Z" fill="#0B4189" />
+          <text x="70.5" y="398.5" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E2</text>
+          <text x="106.5" y="399.5" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">门店</text>
+        </g>
+        <g data-id="E2a" data-kind="e">
+          <title>E2* 门店 · 收银</title>
+          <rect x="47.5" y="617.0" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 617 H 93.5 V 691 H 55.5 Q 47.5 691 47.5 683 V 625 Q 47.5 617 55.5 617 Z" fill="#0B4189" />
+          <text x="70.5" y="660" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E2*</text>
+          <text x="106.5" y="651" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">门店</text>
+          <text x="106.5" y="672" fill="#404040" font-size="16">收银</text>
+        </g>
+        <g data-id="E1a" data-kind="e">
+          <title>E1* 顾客</title>
+          <rect x="47.5" y="843.0" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 843 H 93.5 V 917 H 55.5 Q 47.5 917 47.5 909 V 851 Q 47.5 843 55.5 843 Z" fill="#0B4189" />
+          <text x="70.5" y="886" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E1*</text>
+          <text x="106.5" y="887" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">顾客</text>
+        </g>
+        <g data-id="E3" data-kind="e">
+          <title>E3 云仓</title>
+          <rect x="47.5" y="926.0" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 926 H 93.5 V 1000 H 55.5 Q 47.5 1000 47.5 992 V 934 Q 47.5 926 55.5 926 Z" fill="#0B4189" />
+          <text x="70.5" y="969" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E3</text>
+          <text x="106.5" y="970" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">云仓</text>
+        </g>
+        <g data-id="E4" data-kind="e">
+          <title>E4 配送商</title>
+          <rect x="47.5" y="1009.0" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 1009 H 93.5 V 1083 H 55.5 Q 47.5 1083 47.5 1075 V 1017 Q 47.5 1009 55.5 1009 Z" fill="#0B4189" />
+          <text x="70.5" y="1052" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E4</text>
+          <text x="106.5" y="1053" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">配送商</text>
+        </g>
+        <g data-id="E5" data-kind="e">
+          <title>E5 供应商与厂商</title>
+          <rect x="47.5" y="1187.5" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 1187.5 H 93.5 V 1261.5 H 55.5 Q 47.5 1261.5 47.5 1253.5 V 1195.5 Q 47.5 1187.5 55.5 1187.5 Z" fill="#0B4189" />
+          <text x="70.5" y="1230.5" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E5</text>
+          <text x="106.5" y="1231.5" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">供应商与厂商</text>
+        </g>
+        <g data-id="E6" data-kind="e">
+          <title>E6 内部岗位 · 采购 / 验收</title>
+          <rect x="47.5" y="1282.5" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 1282.5 H 93.5 V 1356.5 H 55.5 Q 47.5 1356.5 47.5 1348.5 V 1290.5 Q 47.5 1282.5 55.5 1282.5 Z" fill="#0B4189" />
+          <text x="70.5" y="1325.5" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E6</text>
+          <text x="106.5" y="1316.5" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">内部岗位</text>
+          <text x="106.5" y="1337.5" fill="#404040" font-size="16">采购 / 验收</text>
+        </g>
+        <g data-id="E2b" data-kind="e">
+          <title>E2* 门店</title>
+          <rect x="47.5" y="1496.5" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 1496.5 H 93.5 V 1570.5 H 55.5 Q 47.5 1570.5 47.5 1562.5 V 1504.5 Q 47.5 1496.5 55.5 1496.5 Z" fill="#0B4189" />
+          <text x="70.5" y="1539.5" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E2*</text>
+          <text x="106.5" y="1540.5" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">门店</text>
+        </g>
+        <g data-id="E6i" data-kind="e">
+          <title>E6* 内部岗位</title>
+          <rect x="47.5" y="1591.5" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 1591.5 H 93.5 V 1665.5 H 55.5 Q 47.5 1665.5 47.5 1657.5 V 1599.5 Q 47.5 1591.5 55.5 1591.5 Z" fill="#0B4189" />
+          <text x="70.5" y="1634.5" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E6*</text>
+          <text x="106.5" y="1635.5" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">内部岗位</text>
+        </g>
+        <g data-id="E1b" data-kind="e">
+          <title>E1* 顾客</title>
+          <rect x="47.5" y="1771.0" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 1771 H 93.5 V 1845 H 55.5 Q 47.5 1845 47.5 1837 V 1779 Q 47.5 1771 55.5 1771 Z" fill="#0B4189" />
+          <text x="70.5" y="1814" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E1*</text>
+          <text x="106.5" y="1815" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">顾客</text>
+        </g>
+        <g data-id="E2c" data-kind="e">
+          <title>E2* 门店 · 退货受理</title>
+          <rect x="47.5" y="1853.0" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 1853 H 93.5 V 1927 H 55.5 Q 47.5 1927 47.5 1919 V 1861 Q 47.5 1853 55.5 1853 Z" fill="#0B4189" />
+          <text x="70.5" y="1896" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E2*</text>
+          <text x="106.5" y="1887" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">门店</text>
+          <text x="106.5" y="1908" fill="#404040" font-size="16">退货受理</text>
+        </g>
+        <g data-id="E6b" data-kind="e">
+          <title>E6* 内部岗位 · 售后</title>
+          <rect x="47.5" y="1935.0" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 55.5 1935 H 93.5 V 2009 H 55.5 Q 47.5 2009 47.5 2001 V 1943 Q 47.5 1935 55.5 1935 Z" fill="#0B4189" />
+          <text x="70.5" y="1978" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E6*</text>
+          <text x="106.5" y="1969" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">内部岗位</text>
+          <text x="106.5" y="1990" fill="#404040" font-size="16">售后</text>
+        </g>
+        <g data-id="D1" data-kind="d">
+          <title>D1 会员卡与会籍</title>
+          <rect x="1870.0" y="293.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,293.00 1870.00,293.00 1870.00,351.00 2210.00,351.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,293.00 1935.00,351.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="329.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D1</text>
+          <text x="1948.0" y="328.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">会员卡与会籍</text>
+        </g>
+        <g data-id="D3" data-kind="d">
+          <title>D3 商品与价格</title>
+          <rect x="1870.0" y="451.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,451.00 1870.00,451.00 1870.00,509.00 2210.00,509.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,451.00 1935.00,509.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="487.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D3</text>
+          <text x="1948.0" y="486.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">商品与价格</text>
+        </g>
+        <g data-id="D4" data-kind="d">
+          <title>D4 库存地点与配送覆盖</title>
+          <rect x="1870.0" y="616.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,616.00 1870.00,616.00 1870.00,674.00 2210.00,674.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,616.00 1935.00,674.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="652.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D4</text>
+          <text x="1948.0" y="651.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">库存地点与配送覆盖</text>
+        </g>
+        <g data-id="D8" data-kind="d">
+          <title>D8 订单与订单明细（含顾客类型）</title>
+          <rect x="1870.0" y="778.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,778.00 1870.00,778.00 1870.00,836.00 2210.00,836.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,778.00 1935.00,836.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="814.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D8</text>
+          <text x="1948.0" y="802.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">订单与订单明细</text>
+          <text x="1948.0" y="825.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">（含顾客类型）</text>
+        </g>
+        <g data-id="D9" data-kind="d">
+          <title>D9 支付与退款记录</title>
+          <rect x="1870.0" y="937.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,937.00 1870.00,937.00 1870.00,995.00 2210.00,995.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,937.00 1935.00,995.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="973.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D9</text>
+          <text x="1948.0" y="972.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">支付与退款记录</text>
+        </g>
+        <g data-id="D10" data-kind="d">
+          <title>D10 实际销售批次</title>
+          <rect x="1870.0" y="1101.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,1101.00 1870.00,1101.00 1870.00,1159.00 2210.00,1159.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,1101.00 1935.00,1159.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="1137.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D10</text>
+          <text x="1948.0" y="1136.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">实际销售批次</text>
+        </g>
+        <g data-id="D12" data-kind="d">
+          <title>D12 供应商 / 厂商与资质</title>
+          <rect x="1870.0" y="1261.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,1261.00 1870.00,1261.00 1870.00,1319.00 2210.00,1319.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,1261.00 1935.00,1319.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="1297.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D12</text>
+          <text x="1948.0" y="1296.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">供应商 / 厂商与资质</text>
+        </g>
+        <g data-id="D13" data-kind="d">
+          <title>D13 采购单与验收单</title>
+          <rect x="1870.0" y="1421.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,1421.00 1870.00,1421.00 1870.00,1479.00 2210.00,1479.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,1421.00 1935.00,1479.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="1457.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D13</text>
+          <text x="1948.0" y="1456.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">采购单与验收单</text>
+        </g>
+        <g data-id="D15" data-kind="d">
+          <title>D15 补货提醒</title>
+          <rect x="1870.0" y="1585.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,1585.00 1870.00,1585.00 1870.00,1643.00 2210.00,1643.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,1585.00 1935.00,1643.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="1621.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D15</text>
+          <text x="1948.0" y="1620.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">补货提醒</text>
+        </g>
+        <g data-id="D6" data-kind="d">
+          <title>D6 批次库存</title>
+          <rect x="1870.0" y="1745.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,1745.00 1870.00,1745.00 1870.00,1803.00 2210.00,1803.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,1745.00 1935.00,1803.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="1781.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D6</text>
+          <text x="1948.0" y="1780.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">批次库存</text>
+        </g>
+        <g data-id="D14" data-kind="d">
+          <title>D14 退货单与处置记录（含渠道、地点）</title>
+          <rect x="1870.0" y="1896.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="2210.00,1896.00 1870.00,1896.00 1870.00,1954.00 2210.00,1954.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1935.00,1896.00 1935.00,1954.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1902.5" y="1932.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D14</text>
+          <text x="1948.0" y="1920.34" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">退货单与处置记录</text>
+          <text x="1948.0" y="1943.34" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">（含渠道、地点）</text>
+        </g>
+        <line x1="49" y1="2036" x2="2212" y2="2036" stroke="#A6A6A6" stroke-width="1" />
+        <rect x="49" y="2060" width="29" height="16" rx="2" fill="#F2F2F2" stroke="#0B4189" />
+        <text x="92" y="2074" font-size="17" fill="#404040">外部实体</text>
+        <ellipse cx="199" cy="2068" rx="14" ry="8" fill="#0B4189" stroke="#0B4189" />
+        <text x="228" y="2074" font-size="17" fill="#404040">数据加工</text>
+        <rect x="321" y="2060" width="29" height="16" fill="#E3EAF3" />
+        <path d="M 350 2060 H 321 V 2076 H 350 M 328 2060 V 2076" stroke="#0B4189" fill="none" />
+        <text x="364" y="2074" font-size="17" fill="#404040">数据存储</text>
+        <line x1="457" y1="2068" x2="489" y2="2068" stroke="#666666" stroke-width="2" marker-end="url(#legend-in)" />
+        <text x="500" y="2074" font-size="17" fill="#404040">输入 / 读存储</text>
+        <line x1="627.32" y1="2068" x2="659.32" y2="2068" stroke="#0B4189" stroke-width="2" marker-end="url(#legend-out)" />
+        <text x="670.32" y="2074" font-size="17" fill="#404040">输出 / 写存储</text>
+        <line x1="797.65" y1="2068" x2="829.65" y2="2068" stroke="#304E75" stroke-width="2" marker-end="url(#legend-handoff)" />
+        <text x="840.65" y="2074" font-size="17" fill="#404040">加工交接</text>
+        <text x="2212" y="2074" text-anchor="end" font-size="16" fill="#404040">依据第 3 步 71 步业务流程与第 4 步基线</text>
+        <text x="49" y="2117" font-size="17" fill="#404040">六个加工之间的六条直接交接走左侧折线。右侧每条连线对应一次共享存储读取或写入。</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

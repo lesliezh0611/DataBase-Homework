@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>系统模块图</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: transparent; }
+    .frame { width: 100%; max-width: 1280px; margin: 0 auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { display: block; width: 100%; min-width: 1280px; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="frame">
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="系统模块图-汇报版-title 系统模块图-汇报版-desc">
+        <title id="系统模块图-汇报版-title">仓储式会员商超运营数据库系统模块图</title>
+        <desc id="系统模块图-汇报版-desc">仓储式会员商超运营数据库包括会籍管理、线下销售、线上销售与配送、商品、库存与采购，以及售后与管理五个模块。</desc>
+        <defs>
+          <marker id="module-arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" markerUnits="userSpaceOnUse" orient="auto">
+            <path d="M0 0 L9 4 L0 8 L2 4 Z" fill="#103f80"/>
+          </marker>
+          <mask id="ring-node-cutouts" maskUnits="userSpaceOnUse" x="460" y="204" width="360" height="348">
+            <rect x="460" y="204" width="360" height="348" fill="white"/>
+            <g fill="black">
+              <circle cx="640" cy="228" r="7"/>
+              <circle cx="512" cy="292" r="7"/>
+              <circle cx="768" cy="292" r="7"/>
+              <circle cx="512" cy="484" r="7"/>
+              <circle cx="768" cy="484" r="7"/>
+            </g>
+          </mask>
+        </defs>
+
+        <g aria-hidden="true">
+          <g mask="url(#ring-node-cutouts)">
+            <circle cx="640" cy="388" r="160" fill="none" stroke="#103f80" stroke-width="1.6"/>
+            <g fill="none" stroke="#7890ab" stroke-width="1.4" stroke-linecap="round">
+              <path d="M640 212 V228"/>
+              <path d="M464 292 H512"/>
+              <path d="M768 292 H816"/>
+              <path d="M464 484 H512"/>
+              <path d="M768 484 H816"/>
+            </g>
+          </g>
+          <g fill="none" stroke="#103f80" stroke-width="2.6" stroke-linecap="round" marker-end="url(#module-arrow)">
+            <path d="M640 280 V246"/>
+            <path d="M554 323 L526 303"/>
+            <path d="M726 323 L754 303"/>
+            <path d="M554 453 L526 473"/>
+            <path d="M726 453 L754 473"/>
+          </g>
+          <g fill="none" stroke="#103f80" stroke-width="1.5">
+            <circle cx="640" cy="228" r="7"/>
+            <circle cx="512" cy="292" r="7"/>
+            <circle cx="768" cy="292" r="7"/>
+            <circle cx="512" cy="484" r="7"/>
+            <circle cx="768" cy="484" r="7"/>
+          </g>
+          <circle cx="640" cy="388" r="108" fill="#103f80"/>
+        </g>
+
+        <g font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif">
+          <g text-anchor="middle" fill="#ffffff" font-weight="600">
+            <text x="640" y="378" font-size="25">仓储式会员商超</text>
+            <text x="640" y="420" font-size="31">运营数据库</text>
+          </g>
+          <g fill="#103f80" font-size="31" font-weight="600">
+            <text x="640" y="124" text-anchor="middle">会籍管理</text>
+            <text x="104" y="297">线下销售</text>
+            <text x="848" y="297">线上销售与配送</text>
+            <text x="104" y="489">商品、库存与采购</text>
+            <text x="848" y="489">售后与管理</text>
+          </g>
+          <g fill="#282d34" font-size="23" font-weight="400">
+            <text x="640" y="161" text-anchor="middle">办卡、激活亲友卡、续费</text>
+            <text x="640" y="194" text-anchor="middle">会籍校验、历史缴费记录</text>
+            <text x="104" y="337">门店验卡收银、登记售出批次</text>
+            <text x="104" y="370">保存成交价、扣减门店库存</text>
+            <text x="848" y="337">地址校验、单仓履约与库存预占</text>
+            <text x="848" y="370">拣货出库、配送状态与取消</text>
+            <text x="104" y="529">商品与批次档案、保质期与存储条件</text>
+            <text x="104" y="559">按地点与批次记录库存和流水</text>
+            <text x="104" y="589">盘点报损、临期与补货预警</text>
+            <text x="104" y="619">供应商、生产厂商与供货资质</text>
+            <text x="104" y="649">采购下单、分批验收入库</text>
+            <text x="848" y="529">线上线下退货、退款及处置</text>
+            <text x="848" y="562">岗位授权、基础经营汇总</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </main>
+</body>
+</html>

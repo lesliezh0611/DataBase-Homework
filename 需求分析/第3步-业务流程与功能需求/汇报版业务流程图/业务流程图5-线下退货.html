@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>业务流程图5　线下退货</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #F2F2F2;
+      --color-ink: #404040;
+      --font-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+    }
+    .frame { max-width: 1452px; width: 100%; margin-inline: auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .diagram-container:focus-visible { outline: 2px solid #0B4189; outline-offset: -2px; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    svg { width: 100%; min-width: 1452px; height: auto; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1 id="page-title" class="visually-hidden">业务流程图5　线下退货</h1>
+
+    <div class="diagram-container" role="region" tabindex="0" aria-labelledby="page-title">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1452 680" role="img" aria-labelledby="business-flow-5-title business-flow-5-desc">
+        <title id="business-flow-5-title">业务流程图5　线下退货</title>
+        <desc id="business-flow-5-desc">业务流程图5　线下退货。左段和右段分别从上至下，B 连接两个阶段，泳道表明每个动作或结果所对应的角色。</desc>
+        <defs>
+          <marker id="business-flow-5-gray" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 10 4 L 0 8 Z" fill="#666666" />
+          </marker>
+          <marker id="business-flow-5-blue" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 10 4 L 0 8 Z" fill="#0B4189" />
+          </marker>
+        </defs>
+        <rect width="1452" height="680" fill="#F2F2F2" />
+        <g data-panel="前段">
+          <rect x="28" y="24" width="224" height="578" fill="#F6F6F6" />
+          <rect x="28" y="24" width="224" height="58" fill="#E3EAF3" />
+          <text x="140" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">顾客</text>
+          <rect x="252" y="24" width="224" height="578" fill="#EDF0F4" />
+          <rect x="252" y="24" width="224" height="58" fill="#E3EAF3" />
+          <line x1="252" y1="24" x2="252" y2="602" stroke="#BBC9D9" stroke-width="1" />
+          <text x="364" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">门店收银员</text>
+          <rect x="476" y="24" width="224" height="578" fill="#F6F6F6" />
+          <rect x="476" y="24" width="224" height="58" fill="#E3EAF3" />
+          <line x1="476" y1="24" x2="476" y2="602" stroke="#BBC9D9" stroke-width="1" />
+          <text x="588" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">门店系统（库存）</text>
+          <rect x="28" y="24" width="672" height="578" rx="4" fill="none" stroke="#BBC9D9" stroke-width="1.2" />
+          <line x1="28" y1="82" x2="700" y2="82" stroke="#BBC9D9" stroke-width="1" />
+        </g>
+        <g data-panel="后段">
+          <rect x="752" y="24" width="224" height="578" fill="#F6F6F6" />
+          <rect x="752" y="24" width="224" height="58" fill="#E3EAF3" />
+          <text x="864" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">顾客</text>
+          <rect x="976" y="24" width="224" height="578" fill="#EDF0F4" />
+          <rect x="976" y="24" width="224" height="58" fill="#E3EAF3" />
+          <line x1="976" y1="24" x2="976" y2="602" stroke="#BBC9D9" stroke-width="1" />
+          <text x="1088" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">门店收银员</text>
+          <rect x="1200" y="24" width="224" height="578" fill="#F6F6F6" />
+          <rect x="1200" y="24" width="224" height="58" fill="#E3EAF3" />
+          <line x1="1200" y1="24" x2="1200" y2="602" stroke="#BBC9D9" stroke-width="1" />
+          <text x="1312" y="60" fill="#0B4189" font-size="18" font-weight="700" text-anchor="middle">门店系统（库存）</text>
+          <rect x="752" y="24" width="672" height="578" rx="4" fill="none" stroke="#BBC9D9" stroke-width="1.2" />
+          <line x1="752" y1="82" x2="1424" y2="82" stroke="#BBC9D9" stroke-width="1" />
+        </g>
+        <g data-from="1" data-to="2" data-label="">
+          <title>顾客到店申请退货 → 出示商品与小票</title>
+          <path d="M 140 196 V 236" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="2" data-to="3" data-label="">
+          <title>出示商品与小票 → 按小票或会员卡查原订单</title>
+          <path d="M 140 284 V 294.5 Q 140 302.5 148 302.5 H 356 Q 364 302.5 364 310.5 V 321" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="3" data-to="4" data-label="">
+          <title>按小票或会员卡查原订单 → 校验退货时限与累计可退数量</title>
+          <path d="M 364 375 V 384 Q 364 392 372 392 H 580 Q 588 392 588 400 V 409" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="4" data-to="5" data-label="">
+          <title>校验退货时限与累计可退数量 → 是否可退？</title>
+          <path d="M 588 463 V 494" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="5" data-to="6" data-label="否">
+          <title>否：是否可退？ → 结束：拒绝并说明原因</title>
+          <path d="M 504 524 H 240" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="5" data-to="7" data-label="是" data-connector="B">
+          <title>是：是否可退？ → 查验商品、包装与小票</title>
+          <path d="M 588 554 V 570" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-blue)" />
+          <path d="M 1088 117 V 148" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="7" data-to="8" data-label="">
+          <title>查验商品、包装与小票 → 选择退单品或整单</title>
+          <path d="M 1088 196 V 236" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="8" data-to="9" data-label="">
+          <title>选择退单品或整单 → 退款（原支付方式）</title>
+          <path d="M 1088 284 V 324" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="9" data-to="10" data-label="">
+          <title>退款（原支付方式） → 可售重新上架，不可售报损</title>
+          <path d="M 1088 372 V 382.5 Q 1088 390.5 1096 390.5 H 1304 Q 1312 390.5 1312 398.5 V 409" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <g data-from="10" data-to="11" data-label="">
+          <title>可售重新上架，不可售报损 → 结束：退货完成</title>
+          <path d="M 1312 463 V 473.5 Q 1312 481.5 1304 481.5 H 872 Q 864 481.5 864 489.5 V 500" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#business-flow-5-gray)" />
+        </g>
+        <rect x="466" y="496" width="22" height="20" rx="2" fill="#F6F6F6" />
+        <text x="477" y="510.8" fill="#404040" font-size="14" font-weight="700" text-anchor="middle">否</text>
+        <rect x="598" y="554" width="22" height="20" rx="2" fill="#F6F6F6" />
+        <text x="609" y="568.8" fill="#0B4189" font-size="14" font-weight="700" text-anchor="middle">是</text>
+        <g data-id="1" data-role-index="0" data-kind="start">
+          <title>顾客到店申请退货</title>
+          <rect x="40" y="148" width="200" height="48" rx="24" fill="#0B4189" />
+          <text x="140" y="178.12" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">顾客到店申请退货</text>
+        </g>
+        <g data-id="2" data-role-index="0" data-kind="step">
+          <title>出示商品与小票</title>
+          <rect x="40" y="236" width="200" height="48" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="140" y="266.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">出示商品与小票</text>
+        </g>
+        <g data-id="3" data-role-index="1" data-kind="step">
+          <title>按小票或会员卡查原订单</title>
+          <rect x="264" y="321" width="200" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="364" y="343.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">按小票或会员卡</text>
+          <text x="364" y="365.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">查原订单</text>
+        </g>
+        <g data-id="4" data-role-index="2" data-kind="step">
+          <title>校验退货时限与累计可退数量</title>
+          <rect x="488" y="409" width="200" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="588" y="431.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">校验退货时限</text>
+          <text x="588" y="453.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">与累计可退数量</text>
+        </g>
+        <g data-id="5" data-role-index="2" data-kind="decision">
+          <title>是否可退？</title>
+          <path d="M 588.0 494.0 L 672.0 524 L 588.0 554.0 L 504.0 524 Z" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.6" />
+          <text x="588" y="529.76" fill="#0B4189" font-size="16" font-weight="700" text-anchor="middle">是否可退？</text>
+        </g>
+        <g data-id="6" data-role-index="0" data-kind="exception">
+          <title>结束：拒绝并说明原因</title>
+          <rect x="40" y="500" width="200" height="48" rx="7" fill="#E3E7EC" stroke="#666666" stroke-width="1.35" />
+          <text x="140" y="530.12" fill="#3B4D61" font-size="17" font-weight="400" text-anchor="middle">结束：拒绝并说明原因</text>
+        </g>
+        <g data-id="7" data-role-index="1" data-kind="step">
+          <title>查验商品、包装与小票</title>
+          <rect x="988" y="148" width="200" height="48" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1088" y="178.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">查验商品、包装与小票</text>
+        </g>
+        <g data-id="8" data-role-index="1" data-kind="step">
+          <title>选择退单品或整单</title>
+          <rect x="988" y="236" width="200" height="48" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1088" y="266.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">选择退单品或整单</text>
+        </g>
+        <g data-id="9" data-role-index="1" data-kind="step">
+          <title>退款（原支付方式）</title>
+          <rect x="988" y="324" width="200" height="48" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1088" y="354.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">退款（原支付方式）</text>
+        </g>
+        <g data-id="10" data-role-index="2" data-kind="step">
+          <title>可售重新上架，不可售报损</title>
+          <rect x="1212" y="409" width="200" height="54" rx="7" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.35" />
+          <text x="1312" y="431.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">可售重新上架，</text>
+          <text x="1312" y="453.12" fill="#404040" font-size="17" font-weight="400" text-anchor="middle">不可售报损</text>
+        </g>
+        <g data-id="11" data-role-index="0" data-kind="end">
+          <title>结束：退货完成</title>
+          <rect x="764" y="500" width="200" height="48" rx="24" fill="#0B4189" />
+          <text x="864" y="530.12" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">结束：退货完成</text>
+        </g>
+        <g data-connector="B" data-direction="out">
+          <circle cx="588" cy="582" r="12" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.6" />
+          <text x="588" y="586.8" fill="#0B4189" font-size="13" font-weight="700" text-anchor="middle">B</text>
+        </g>
+        <g data-connector="B" data-direction="in">
+          <circle cx="1088" cy="105" r="12" fill="#0B4189" stroke="#0B4189" stroke-width="1.6" />
+          <text x="1088" y="109.8" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">B</text>
+        </g>
+        <rect x="28" y="618" width="28" height="16" rx="8" fill="#0B4189" stroke="#0B4189" />
+        <text x="66" y="631" fill="#404040" font-size="14" font-weight="400" text-anchor="start">开始 / 结束</text>
+        <rect x="161" y="618" width="28" height="16" rx="3" fill="#F2F2F2" stroke="#0B4189" />
+        <text x="199" y="631" fill="#404040" font-size="14" font-weight="400" text-anchor="start">处理步骤</text>
+        <path d="M 279 626 L 293 618 L 307 626 L 293 634 Z" fill="#E3EAF3" stroke="#0B4189" />
+        <text x="317" y="631" fill="#404040" font-size="14" font-weight="400" text-anchor="start">判断条件</text>
+        <rect x="397" y="618" width="28" height="16" rx="3" fill="#E3E7EC" stroke="#666666" />
+        <text x="435" y="631" fill="#404040" font-size="14" font-weight="400" text-anchor="start">异常 / 提前结束</text>
+        <circle cx="571" cy="626" r="9" fill="#F2F2F2" stroke="#0B4189" />
+        <text x="571" y="630" fill="#0B4189" font-size="10" font-weight="700" text-anchor="middle">B</text>
+        <text x="596" y="631" fill="#404040" font-size="14" font-weight="400" text-anchor="start">同字母处接续</text>
+        <text x="28" y="659" fill="#404040" font-size="14" font-weight="400" text-anchor="start">每段自上而下，左段 B 接右段 B。线下退货必须能查到原订单，退单品与整单使用同一套数量校验。</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

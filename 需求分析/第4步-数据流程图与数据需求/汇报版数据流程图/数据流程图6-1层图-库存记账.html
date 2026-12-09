@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>图 6　库存记账</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #F2F2F2;
+      --color-ink: #404040;
+      --font-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+    }
+    .frame { max-width: 1882px; width: 100%; margin-inline: auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .diagram-container:focus-visible { outline: 2px solid #0B4189; outline-offset: -2px; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    svg { width: 100%; min-width: 1882px; height: auto; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1 id="page-title" class="visually-hidden">图 6　库存记账</h1>
+
+    <div class="diagram-container" role="region" tabindex="0" aria-labelledby="page-title">
+      <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="dfd-6-title dfd-6-desc" viewBox="24 232 1882 988">
+        <title id="dfd-6-title">图 6　库存记账</title>
+        <desc id="dfd-6-desc">图 6　库存记账，展示相关的业务主体、数据加工、数据存储和各方之间的数据交换。</desc>
+        <defs>
+          <marker id="dfd-6-in" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#666666" />
+          </marker>
+          <marker id="legend-in" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#666666" />
+          </marker>
+          <marker id="dfd-6-out" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#0B4189" />
+          </marker>
+          <marker id="legend-out" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#0B4189" />
+          </marker>
+          <marker id="dfd-6-read" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#666666" />
+          </marker>
+          <marker id="dfd-6-write" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#0B4189" />
+          </marker>
+          <marker id="dfd-6-inner" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#304E75" />
+          </marker>
+          <marker id="dfd-6-handoff" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#304E75" />
+          </marker>
+          <marker id="legend-handoff" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#304E75" />
+          </marker>
+        </defs>
+        <rect x="24" y="232" width="1882" height="988" fill="#F2F2F2" />
+        <g data-from="@others" data-to="5.1">
+          <title>入库、扣减、预占、释放、报损指令</title>
+          <path d="M 329 370 H 694" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-6-handoff)" />
+        </g>
+        <g data-from="5.2" data-to="@3">
+          <title>可售量与预占结果（履约仓、批次）</title>
+          <path d="M 697.96 677 H 680 Q 672 677 672 669 V 640 Q 672 632 664 632 H 276.5" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-6-handoff)" />
+        </g>
+        <g data-from="5.2" data-to="@4">
+          <title>补货提醒</title>
+          <path d="M 697.96 703 H 680 Q 672 703 672 711 V 740 Q 672 748 664 748 H 276.5" fill="none" stroke="#304E75" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dfd-6-handoff)" />
+        </g>
+        <g data-from="E6" data-to="5.3">
+          <title>盘点单、报损单、实盘数量</title>
+          <path d="M 276.5 1005 H 694" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-6-in)" />
+        </g>
+        <g data-from="5.2" data-to="E2">
+          <title>门店库存与可售量结果</title>
+          <path d="M 770 740 H 720 Q 712 740 712 748 V 851 Q 712 859 704 859 H 276.5" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-6-out)" />
+        </g>
+        <g data-from="5.1" data-to="5.2">
+          <title>结存与预占量</title>
+          <path d="M 855 429 V 631" fill="none" stroke="#304E75" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#dfd-6-inner)" />
+        </g>
+        <g data-from="5.1" data-to="D7">
+          <title>写入</title>
+          <path d="M 959.64 414.84 H 1092 Q 1100 414.84 1100 422.84 V 974.96 Q 1100 982.96 1108 982.96 H 1412 A 8 8 0 0 1 1428 982.96 H 1525" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 959.64 414.84 H 1092 Q 1100 414.84 1100 422.84 V 974.96 Q 1100 982.96 1108 982.96 H 1412 A 8 8 0 0 1 1428 982.96 H 1525" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-6-write)" />
+        </g>
+        <g data-from="5.1" data-to="D6">
+          <title>写入</title>
+          <path d="M 1003.92 392.42 H 1132 Q 1140 392.42 1140 400.42 V 595.98 Q 1140 603.98 1148 603.98 H 1525" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-6-write)" />
+        </g>
+        <g data-from="D6" data-to="5.1">
+          <title>读取</title>
+          <path d="M 1525 592.96 H 1188 Q 1180 592.96 1180 584.96 V 378 Q 1180 370 1172 370 H 1016" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-6-read)" />
+        </g>
+        <g data-from="5.2" data-to="D15">
+          <title>写入</title>
+          <path d="M 959.64 734.84 H 1092 A 8 8 0 0 1 1108 734.84 H 1212 Q 1220 734.84 1220 742.84 V 782 Q 1220 790 1228 790 H 1412 A 8 8 0 0 1 1428 790 H 1525" fill="none" stroke="#F2F2F2" stroke-width="6" stroke-linejoin="round" />
+          <path d="M 959.64 734.84 H 1092 A 8 8 0 0 1 1108 734.84 H 1212 Q 1220 734.84 1220 742.84 V 782 Q 1220 790 1228 790 H 1412 A 8 8 0 0 1 1428 790 H 1525" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-6-write)" />
+        </g>
+        <g data-from="5.3" data-to="D7">
+          <title>写入</title>
+          <path d="M 959.64 1049.84 H 1252 Q 1260 1049.84 1260 1041.84 V 1035.04 Q 1260 1027.04 1268 1027.04 H 1525" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-6-write)" />
+        </g>
+        <g data-from="D6" data-to="5.2">
+          <title>读取</title>
+          <path d="M 1525 615 H 1308 Q 1300 615 1300 623 V 637.16 Q 1300 645.16 1292 645.16 H 1108 A 8 8 0 0 0 1092 645.16 H 959.64" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1525 615 H 1308 Q 1300 615 1300 623 V 637.16 Q 1300 645.16 1292 645.16 H 1108 A 8 8 0 0 0 1092 645.16 H 959.64" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-6-read)" />
+        </g>
+        <g data-from="D6" data-to="5.3">
+          <title>读取</title>
+          <path d="M 1525 626.02 H 1348 Q 1340 626.02 1340 634.02 V 782 A 8 8 0 0 0 1340 798 V 952.16 Q 1340 960.16 1332 960.16 H 1108 A 8 8 0 0 0 1092 960.16 H 959.64" fill="none" stroke="#F2F2F2" stroke-width="5.9" stroke-linejoin="round" />
+          <path d="M 1525 626.02 H 1348 Q 1340 626.02 1340 634.02 V 782 A 8 8 0 0 0 1340 798 V 952.16 Q 1340 960.16 1332 960.16 H 1108 A 8 8 0 0 0 1092 960.16 H 959.64" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-6-read)" />
+        </g>
+        <g data-from="D10" data-to="5.1">
+          <title>读取</title>
+          <path d="M 1525 418 H 1388 Q 1380 418 1380 410 V 355.58 Q 1380 347.58 1372 347.58 H 1003.92" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-6-read)" />
+        </g>
+        <g data-from="5.3" data-to="D6">
+          <title>写入</title>
+          <path d="M 1016 1005 H 1412 Q 1420 1005 1420 997 V 645.04 Q 1420 637.04 1428 637.04 H 1525" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" marker-end="url(#dfd-6-write)" />
+        </g>
+        <g data-from="D5" data-to="5.1">
+          <title>读取</title>
+          <path d="M 1525 285 H 1468 Q 1460 285 1460 293 V 317.16 Q 1460 325.16 1452 325.16 H 959.64" fill="none" stroke="#666666" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#dfd-6-read)" />
+        </g>
+        <g data-flow-label="入库、扣减、预占、释放、报损指令">
+          <rect x="361" y="341.68" width="296" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="509" y="362.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#304E75">入库、扣减、预占、释放、报损指令</text>
+        </g>
+        <g data-flow-label="可售量与预占结果（履约仓、批次）">
+          <rect x="350" y="604.78" width="280" height="25.46" rx="2" fill="#F2F2F2" />
+          <text x="490" y="624.48" text-anchor="middle" font-size="17" font-weight="normal" fill="#304E75">可售量与预占结果（履约仓、批次）</text>
+        </g>
+        <g data-flow-label="补货提醒">
+          <rect x="450" y="719.68" width="80" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="490" y="740.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#304E75">补货提醒</text>
+        </g>
+        <g data-flow-label="盘点单、报损单、实盘数量">
+          <rect x="378" y="976.68" width="224" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="490" y="997.48" text-anchor="middle" font-size="18" font-weight="normal" fill="#404040">盘点单、报损单、实盘数量</text>
+        </g>
+        <g data-flow-label="结存与预占量">
+          <rect x="863" y="515.68" width="116" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="867" y="536.48" text-anchor="start" font-size="18" font-weight="normal" fill="#404040">结存与预占量</text>
+        </g>
+        <g data-flow-label="门店库存与可售量结果">
+          <rect x="397" y="829.2" width="188" height="26.84" rx="2" fill="#F2F2F2" />
+          <text x="491" y="850" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">门店库存与可售量结果</text>
+        </g>
+        <g data-id="5.1" data-kind="p">
+          <title>5.1 库存变动记账</title>
+          <ellipse cx="855" cy="370" rx="161.0" ry="59.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="855" y="362.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">5.1</text>
+          <text x="855" y="391.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">库存变动记账</text>
+        </g>
+        <g data-id="5.2" data-kind="p">
+          <title>5.2 可售量计算与补货判定</title>
+          <ellipse cx="855" cy="690" rx="161.0" ry="59.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="855" y="682.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">5.2</text>
+          <text x="855" y="711.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">可售量计算与补货判定</text>
+        </g>
+        <g data-id="5.3" data-kind="p">
+          <title>5.3 盘点与报损</title>
+          <ellipse cx="855" cy="1005" rx="161.0" ry="59.0" fill="#0B4189" stroke="#0B4189" stroke-width="1.8" />
+          <text x="855" y="997.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#FFFFFF">5.3</text>
+          <text x="855" y="1026.06" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">盘点与报损</text>
+        </g>
+        <g data-id="@others" data-kind="b">
+          <title>其他加工 （P2 / P3 / P4 / P6）</title>
+          <ellipse cx="190" cy="370.0" rx="139.0" ry="42.0" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.8" />
+          <text x="190" y="362.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">其他加工</text>
+          <text x="190" y="391.06" text-anchor="middle" font-size="22" font-weight="700" fill="#0B4189">（P2 / P3 / P4 / P6）</text>
+        </g>
+        <g data-id="@3" data-kind="b">
+          <title>P3 线上订单与履约</title>
+          <ellipse cx="164" cy="632.0" rx="112.5" ry="37.0" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.8" />
+          <text x="164" y="624.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">P3</text>
+          <text x="164" y="653.06" text-anchor="middle" font-size="22" font-weight="700" fill="#0B4189">线上订单与履约</text>
+        </g>
+        <g data-id="@4" data-kind="b">
+          <title>P4 采购验收入库</title>
+          <ellipse cx="164" cy="748.0" rx="112.5" ry="37.0" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.8" />
+          <text x="164" y="740.98" text-anchor="middle" font-size="18" font-weight="normal" fill="#0B4189">P4</text>
+          <text x="164" y="769.06" text-anchor="middle" font-size="22" font-weight="700" fill="#0B4189">采购验收入库</text>
+        </g>
+        <g data-id="E2" data-kind="e">
+          <title>E2 门店</title>
+          <rect x="51.5" y="822" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 59.5 822 H 97.5 V 896 H 59.5 Q 51.5 896 51.5 888 V 830 Q 51.5 822 59.5 822 Z" fill="#0B4189" />
+          <text x="74.5" y="865" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E2</text>
+          <text x="110.5" y="866" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">门店</text>
+        </g>
+        <g data-id="E6" data-kind="e">
+          <title>E6 内部岗位 · 库存管理员</title>
+          <rect x="51.5" y="968.0" width="225" height="74" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" rx="8" />
+          <path d="M 59.5 968 H 97.5 V 1042 H 59.5 Q 51.5 1042 51.5 1034 V 976 Q 51.5 968 59.5 968 Z" fill="#0B4189" />
+          <text x="74.5" y="1011" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">E6</text>
+          <text x="110.5" y="1002" text-anchor="start" font-size="21" font-weight="700" fill="#0B4189">内部岗位</text>
+          <text x="110.5" y="1023" fill="#404040" font-size="16">库存管理员</text>
+        </g>
+        <g data-id="D5" data-kind="d">
+          <title>D5 商品批次</title>
+          <rect x="1525.0" y="256.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="1865.00,256.00 1525.00,256.00 1525.00,314.00 1865.00,314.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1590.00,256.00 1590.00,314.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1557.5" y="292.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D5</text>
+          <text x="1603.0" y="291.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">商品批次</text>
+        </g>
+        <g data-id="D10" data-kind="d">
+          <title>D10 实际销售批次</title>
+          <rect x="1525.0" y="389.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="1865.00,389.00 1525.00,389.00 1525.00,447.00 1865.00,447.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1590.00,389.00 1590.00,447.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1557.5" y="425.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D10</text>
+          <text x="1603.0" y="424.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">实际销售批次</text>
+        </g>
+        <g data-id="D6" data-kind="d">
+          <title>D6 批次库存</title>
+          <rect x="1525.0" y="586.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="1865.00,586.00 1525.00,586.00 1525.00,644.00 1865.00,644.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1590.00,586.00 1590.00,644.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1557.5" y="622.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D6</text>
+          <text x="1603.0" y="621.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">批次库存</text>
+        </g>
+        <g data-id="D15" data-kind="d">
+          <title>D15 补货提醒</title>
+          <rect x="1525.0" y="761.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="1865.00,761.00 1525.00,761.00 1525.00,819.00 1865.00,819.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1590.00,761.00 1590.00,819.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1557.5" y="797.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D15</text>
+          <text x="1603.0" y="796.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">补货提醒</text>
+        </g>
+        <g data-id="D7" data-kind="d">
+          <title>D7 库存流水</title>
+          <rect x="1525.0" y="976.0" width="340" height="58" fill="#E3EAF3" stroke="none" stroke-width="1" />
+          <polyline points="1865.00,976.00 1525.00,976.00 1525.00,1034.00 1865.00,1034.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <polyline points="1590.00,976.00 1590.00,1034.00" fill="none" stroke="#0B4189" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="1557.5" y="1012.56" text-anchor="middle" font-size="21" font-weight="700" fill="#0B4189">D7</text>
+          <text x="1603.0" y="1011.84" text-anchor="start" font-size="19" font-weight="normal" fill="#404040">库存流水</text>
+        </g>
+        <line x1="49" y1="1088" x2="1882" y2="1088" stroke="#A6A6A6" stroke-width="1" />
+        <rect x="49" y="1112" width="29" height="16" rx="2" fill="#F2F2F2" stroke="#0B4189" />
+        <text x="92" y="1126" font-size="17" fill="#404040">外部实体</text>
+        <ellipse cx="199" cy="1120" rx="14" ry="8" fill="#0B4189" stroke="#0B4189" />
+        <text x="228" y="1126" font-size="17" fill="#404040">数据加工</text>
+        <ellipse cx="335" cy="1120" rx="14" ry="8" fill="#E3EAF3" stroke="#0B4189" />
+        <text x="364" y="1126" font-size="17" fill="#404040">相邻加工</text>
+        <rect x="457" y="1112" width="29" height="16" fill="#E3EAF3" />
+        <path d="M 486 1112 H 457 V 1128 H 486 M 464 1112 V 1128" stroke="#0B4189" fill="none" />
+        <text x="500" y="1126" font-size="17" fill="#404040">数据存储</text>
+        <line x1="593" y1="1120" x2="625" y2="1120" stroke="#666666" stroke-width="2" marker-end="url(#legend-in)" />
+        <text x="636" y="1126" font-size="17" fill="#404040">输入 / 读存储</text>
+        <line x1="763.32" y1="1120" x2="795.32" y2="1120" stroke="#0B4189" stroke-width="2" marker-end="url(#legend-out)" />
+        <text x="806.32" y="1126" font-size="17" fill="#404040">输出 / 写存储</text>
+        <line x1="933.65" y1="1120" x2="965.65" y2="1120" stroke="#304E75" stroke-width="2" marker-end="url(#legend-handoff)" />
+        <text x="976.65" y="1126" font-size="17" fill="#404040">加工交接</text>
+        <text x="1882" y="1126" text-anchor="end" font-size="16" fill="#404040">依据第 3 步 71 步业务流程与第 4 步基线</text>
+        <text x="49" y="1169" font-size="17" fill="#404040">可售量等于在库量减去预占量。批次档案与实际销售批次供记账核对，盘点与报损按实盘数量调整库存。</text>
+        <text x="49" y="1196" font-size="17" fill="#404040">5.1 按地点编号与批次号记账。门店扣减用门店地点，线上用履约仓，入库用收货地点，退货处置用退回地点。</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

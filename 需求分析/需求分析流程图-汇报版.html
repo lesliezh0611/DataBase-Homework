@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>需求分析流程图</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #F2F2F2;
+      --color-ink: #404040;
+      --font-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+    }
+    .frame { max-width: 1280px; width: 100%; margin-inline: auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .diagram-container:focus-visible { outline: 2px solid #0B4189; outline-offset: -2px; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    svg { width: 100%; min-width: 1280px; height: auto; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1 id="page-title" class="visually-hidden">需求分析流程图</h1>
+
+    <div class="diagram-container" role="region" tabindex="0" aria-labelledby="page-title">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 588" role="img" aria-labelledby="requirements-flow-title requirements-flow-desc">
+        <title id="requirements-flow-title">需求分析流程图</title>
+        <desc id="requirements-flow-desc">需求分析分六步推进。关键场景走查通过后进入 ER 建模，未通过则修订受影响的产出并回到第 2 步。</desc>
+        <defs>
+          <marker id="requirements-flow-flow" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#666666" />
+          </marker>
+          <marker id="requirements-flow-accept" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#0B4189" />
+          </marker>
+          <marker id="requirements-flow-review" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M 0 0 L 12 5 L 0 10 Z" fill="#666666" />
+          </marker>
+        </defs>
+        <rect width="1280" height="588" fill="#F2F2F2" />
+        <g data-from="1" data-to="2">
+          <path d="M 412 140 H 466" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-flow)" />
+        </g>
+        <g data-from="2" data-to="3">
+          <path d="M 814 140 H 868" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-flow)" />
+        </g>
+        <g data-from="3" data-to="4">
+          <path d="M 1042 192 V 254" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-flow)" />
+        </g>
+        <g data-from="4" data-to="5">
+          <path d="M 868 306 H 814" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-flow)" />
+        </g>
+        <g data-from="5" data-to="6">
+          <path d="M 466 306 H 412" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-flow)" />
+        </g>
+        <g data-from="6" data-to="check">
+          <path d="M 238 358 V 396 Q 238 404 246 404 H 632 Q 640 404 640 412 V 450" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-flow)" />
+        </g>
+        <g data-from="check" data-to="revision">
+          <title>否</title>
+          <path d="M 516 506 H 412" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-flow)" />
+        </g>
+        <g data-from="check" data-to="er">
+          <title>是</title>
+          <path d="M 764 506 H 868" fill="none" stroke="#0B4189" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-accept)" />
+        </g>
+        <g data-from="revision" data-to="2">
+          <title>返回第 2 步</title>
+          <path d="M 64 506 H 34 Q 26 506 26 498 V 56 Q 26 48 34 48 H 632 Q 640 48 640 56 V 88" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#requirements-flow-review)" stroke-dasharray="7 5" />
+        </g>
+        <rect x="444" y="473" width="40" height="25" rx="2" fill="#F2F2F2" />
+        <text x="464" y="491" font-size="17" font-weight="700" fill="#404040" text-anchor="middle">否</text>
+        <rect x="796" y="473" width="40" height="25" rx="2" fill="#F2F2F2" />
+        <text x="816" y="491" font-size="17" font-weight="700" fill="#0B4189" text-anchor="middle">是</text>
+        <rect x="277" y="15" width="112" height="25" rx="2" fill="#F2F2F2" />
+        <text x="333" y="33" font-size="17" font-weight="700" fill="#404040" text-anchor="middle">返回第 2 步</text>
+        <g data-id="1" data-kind="step">
+          <rect x="64" y="88" width="348" height="104" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 72 88 H 116 V 192 H 72 Q 64 192 64 184 V 96 Q 64 88 72 88 Z" fill="#0B4189" />
+          <text x="90" y="147" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+          <text x="131" y="131" font-size="20" font-weight="700" fill="#0B4189" text-anchor="start">确定系统范围与模块</text>
+          <text x="131" y="160" font-size="16" font-weight="400" fill="#404040" text-anchor="start">范围说明、系统模块图</text>
+        </g>
+        <g data-id="2" data-kind="step">
+          <rect x="466" y="88" width="348" height="104" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 474 88 H 518 V 192 H 474 Q 466 192 466 184 V 96 Q 466 88 474 88 Z" fill="#0B4189" />
+          <text x="492" y="147" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+          <text x="533" y="131" font-size="20" font-weight="700" fill="#0B4189" text-anchor="start">收集并整合角色需求</text>
+          <text x="533" y="160" font-size="16" font-weight="400" fill="#404040" text-anchor="start">角色需求表、需求来源对照表</text>
+        </g>
+        <g data-id="3" data-kind="step">
+          <rect x="868" y="88" width="348" height="104" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 876 88 H 920 V 192 H 876 Q 868 192 868 184 V 96 Q 868 88 876 88 Z" fill="#0B4189" />
+          <text x="894" y="147" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+          <text x="935" y="131" font-size="20" font-weight="700" fill="#0B4189" text-anchor="start">梳理业务流程，提炼功能需求</text>
+          <text x="935" y="160" font-size="16" font-weight="400" fill="#404040" text-anchor="start">业务流程图、功能需求清单</text>
+        </g>
+        <g data-id="4" data-kind="step">
+          <rect x="868" y="254" width="348" height="104" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 876 254 H 920 V 358 H 876 Q 868 358 868 350 V 262 Q 868 254 876 254 Z" fill="#0B4189" />
+          <text x="894" y="313" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+          <text x="935" y="297" font-size="20" font-weight="700" fill="#0B4189" text-anchor="start">分析数据流，识别数据需求</text>
+          <text x="935" y="326" font-size="16" font-weight="400" fill="#404040" text-anchor="start">数据流程图、数据需求清单</text>
+        </g>
+        <g data-id="5" data-kind="step">
+          <rect x="466" y="254" width="348" height="104" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 474 254 H 518 V 358 H 474 Q 466 358 466 350 V 262 Q 466 254 474 254 Z" fill="#0B4189" />
+          <text x="492" y="313" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+          <text x="533" y="297" font-size="20" font-weight="700" fill="#0B4189" text-anchor="start">定义数据字典与规则</text>
+          <text x="533" y="326" font-size="16" font-weight="400" fill="#404040" text-anchor="start">数据字典、业务规则清单、角色权限表</text>
+        </g>
+        <g data-id="6" data-kind="step">
+          <rect x="64" y="254" width="348" height="104" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 72 254 H 116 V 358 H 72 Q 64 358 64 350 V 262 Q 64 254 72 254 Z" fill="#0B4189" />
+          <text x="90" y="313" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+          <text x="131" y="297" font-size="20" font-weight="700" fill="#0B4189" text-anchor="start">走查并确认需求</text>
+          <text x="131" y="326" font-size="16" font-weight="400" fill="#404040" text-anchor="start">需求分析章节、验收用例</text>
+        </g>
+        <g data-id="check" data-kind="decision">
+          <path d="M 640 450 L 764 506 L 640 562 L 516 506 Z" fill="#0B4189" stroke="#0B4189" stroke-width="1.5" />
+          <text x="640" y="512" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">关键场景通过？</text>
+        </g>
+        <g data-id="revision" data-kind="step">
+          <rect x="64" y="452" width="348" height="108" rx="8" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.5" />
+          <text x="85" y="485" font-size="20" font-weight="700" fill="#0B4189" text-anchor="start">回查并修订</text>
+          <text x="85" y="513" font-size="16" font-weight="400" fill="#404040" text-anchor="start">补齐缺漏或统一口径</text>
+          <text x="85" y="536" font-size="16" font-weight="400" fill="#404040" text-anchor="start">更新受影响的产出</text>
+        </g>
+        <g data-id="er" data-kind="end">
+          <ellipse cx="1042" cy="506" rx="174" ry="52" fill="#E3EAF3" stroke="#0B4189" stroke-width="1.5" />
+          <text x="1042" y="501" font-size="21" font-weight="700" fill="#0B4189" text-anchor="middle">进入概念设计</text>
+          <text x="1042" y="529" font-size="17" font-weight="400" fill="#404040" text-anchor="middle">ER 建模</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>图 1 · 顶层数据流程图 · 系统与外部实体</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #F2F2F2;
+      --color-ink: #404040;
+      --font-sans: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+    }
+    .frame { max-width: 1232px; width: 100%; margin-inline: auto; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .diagram-container:focus-visible { outline: 2px solid #0B4189; outline-offset: -2px; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    svg { width: 100%; min-width: 1232px; height: auto; display: block; }
+    svg .node-name { font-weight: 700; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <h1 id="page-title" class="visually-hidden">图 1　系统与外部实体</h1>
+
+    <div class="diagram-container" role="region" tabindex="0" aria-labelledby="page-title">
+      <svg viewBox="24 132 1232 588" role="img" aria-labelledby="dfd-context-title dfd-context-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="dfd-context-title">图 1　系统与外部实体</title>
+        <desc id="dfd-context-desc">顶层数据流程图，展示商超运营数据库系统与顾客、门店、云仓、配送商、供应商与厂商、内部岗位之间的十二条有向数据流。</desc>
+        <defs>
+          <marker id="arrow-in" markerWidth="11" markerHeight="10" refX="11" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0 L11 5 L0 10Z" fill="#666666" />
+          </marker>
+          <marker id="arrow-out" markerWidth="11" markerHeight="10" refX="11" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0 L11 5 L0 10Z" fill="#0B4189" />
+          </marker>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0,8 3,0 6" fill="#666666" />
+          </marker>
+        </defs>
+        <rect x="24" y="132" width="1232" height="588" fill="#F2F2F2" />
+        <g data-from="E1" data-to="0">
+          <title>办卡、续费、下单、支付、退货申请</title>
+          <path d="M 224 208 H 580 Q 588 208 588 216 V 301.24" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#arrow-in)" />
+        </g>
+        <g data-from="0" data-to="E1">
+          <title>办卡/续费结果、订单与退款结果</title>
+          <path d="M 548 319.6 V 252 Q 548 244 540 244 H 224" fill="none" stroke="#0B4189" stroke-width="2" marker-end="url(#arrow-out)" />
+        </g>
+        <g data-from="E2" data-to="0">
+          <title>验卡请求、成交与实际销售批次</title>
+          <line x1="224" y1="360" x2="514.97" y2="360" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#arrow-in)" />
+        </g>
+        <g data-from="0" data-to="E2">
+          <title>验卡结果、会员价、订单凭证、门店库存与可售量结果</title>
+          <line x1="514.97" y1="396" x2="224" y2="396" fill="none" stroke="#0B4189" stroke-width="2" marker-end="url(#arrow-out)" />
+        </g>
+        <g data-from="E3" data-to="0">
+          <title>承接确认、拣货批次、出库确认</title>
+          <path d="M 224 512 H 540 Q 548 512 548 504 V 436.4" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#arrow-in)" />
+        </g>
+        <g data-from="0" data-to="E3">
+          <title>选仓与预占结果、拣货任务</title>
+          <path d="M 588 454.76 V 540 Q 588 548 580 548 H 224" fill="none" stroke="#0B4189" stroke-width="2" marker-end="url(#arrow-out)" />
+        </g>
+        <g data-from="E4" data-to="0">
+          <title>送达确认</title>
+          <path d="M 1056 208 H 700 Q 692 208 692 216 V 301.24" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#arrow-in)" />
+        </g>
+        <g data-from="0" data-to="E4">
+          <title>配送单</title>
+          <path d="M 732 319.6 V 252 Q 732 244 740 244 H 1056" fill="none" stroke="#0B4189" stroke-width="2" marker-end="url(#arrow-out)" />
+        </g>
+        <g data-from="E5" data-to="0">
+          <title>资质资料、交货与随附凭证</title>
+          <line x1="1056" y1="360" x2="765.03" y2="360" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#arrow-in)" />
+        </g>
+        <g data-from="0" data-to="E5">
+          <title>采购单、验收结果</title>
+          <line x1="765.03" y1="396" x2="1056" y2="396" fill="none" stroke="#0B4189" stroke-width="2" marker-end="url(#arrow-out)" />
+        </g>
+        <g data-from="E6" data-to="0">
+          <title>采购与验收记录、盘点单与报损单、审核结果</title>
+          <path d="M 1056 512 H 740 Q 732 512 732 504 V 436.4" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#arrow-in)" />
+        </g>
+        <g data-from="0" data-to="E6">
+          <title>补货提醒、经营汇总</title>
+          <path d="M 692 454.76 V 540 Q 692 548 700 548 H 1056" fill="none" stroke="#0B4189" stroke-width="2" marker-end="url(#arrow-out)" />
+        </g>
+        <g data-label-from="E1" data-label-to="0">
+          <rect x="288" y="155" width="156" height="44" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#404040" font-size="16" font-weight="400"><tspan x="366" y="173">办卡、续费、下单、</tspan><tspan x="366" y="193">支付、退货申请</tspan></text>
+        </g>
+        <g data-label-from="0" data-label-to="E1">
+          <rect x="240" y="251" width="252" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#0B4189" font-size="16" font-weight="400"><tspan x="366" y="269">办卡/续费结果、订单与退款结果</tspan></text>
+        </g>
+        <g data-label-from="E2" data-label-to="0">
+          <rect x="248" y="327" width="236" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#404040" font-size="16" font-weight="400"><tspan x="366" y="345">验卡请求、成交与实际销售批次</tspan></text>
+        </g>
+        <g data-label-from="0" data-label-to="E2">
+          <rect x="248" y="403" width="236" height="43" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#0B4189" font-size="16" font-weight="400"><tspan x="366" y="421">验卡结果、会员价、订单凭证、</tspan><tspan x="366" y="440">门店库存与可售量结果</tspan></text>
+        </g>
+        <g data-label-from="E3" data-label-to="0">
+          <rect x="248" y="479" width="236" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#404040" font-size="16" font-weight="400"><tspan x="366" y="497">承接确认、拣货批次、出库确认</tspan></text>
+        </g>
+        <g data-label-from="0" data-label-to="E3">
+          <rect x="264" y="555" width="204" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#0B4189" font-size="16" font-weight="400"><tspan x="366" y="573">选仓与预占结果、拣货任务</tspan></text>
+        </g>
+        <g data-label-from="E4" data-label-to="0">
+          <rect x="876" y="175" width="76" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#404040" font-size="16" font-weight="400"><tspan x="914" y="193">送达确认</tspan></text>
+        </g>
+        <g data-label-from="0" data-label-to="E4">
+          <rect x="884" y="251" width="60" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#0B4189" font-size="16" font-weight="400"><tspan x="914" y="269">配送单</tspan></text>
+        </g>
+        <g data-label-from="E5" data-label-to="0">
+          <rect x="812" y="327" width="204" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#404040" font-size="16" font-weight="400"><tspan x="914" y="345">资质资料、交货与随附凭证</tspan></text>
+        </g>
+        <g data-label-from="0" data-label-to="E5">
+          <rect x="844" y="403" width="140" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#0B4189" font-size="16" font-weight="400"><tspan x="914" y="421">采购单、验收结果</tspan></text>
+        </g>
+        <g data-label-from="E6" data-label-to="0">
+          <rect x="812" y="460" width="204" height="43" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#404040" font-size="16" font-weight="400"><tspan x="914" y="478">采购与验收记录、</tspan><tspan x="914" y="497">盘点单与报损单、审核结果</tspan></text>
+        </g>
+        <g data-label-from="0" data-label-to="E6">
+          <rect x="836" y="555" width="156" height="24" rx="2" fill="#F2F2F2" />
+          <text text-anchor="middle" fill="#0B4189" font-size="16" font-weight="400"><tspan x="914" y="573">补货提醒、经营汇总</tspan></text>
+        </g>
+        <g data-id="0" data-kind="p">
+          <title>0 商超运营数据库系统</title>
+          <ellipse cx="640" cy="378" rx="128" ry="84" fill="#0B4189" />
+          <text x="640" y="355" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="400">加工 0</text>
+          <text x="640" y="386" text-anchor="middle" fill="#FFFFFF" class="node-name" font-size="21">商超运营数据库系统</text>
+        </g>
+        <g data-id="E1" data-kind="e">
+          <title>E1   顾客 会员 / 非会员</title>
+          <rect x="48" y="172" width="176" height="108" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 56 172 H 88 V 280 H 56 Q 48 280 48 272 V 180 Q 48 172 56 172 Z" fill="#0B4189" />
+          <text x="68" y="232" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">E1</text>
+          <text x="102" y="221" fill="#0B4189" class="node-name" font-size="18">顾客</text>
+          <text x="102" y="245" fill="#404040" font-size="13">会员 / 非会员</text>
+        </g>
+        <g data-id="E2" data-kind="e">
+          <title>E2   门店 收银 / 会籍</title>
+          <rect x="48" y="324" width="176" height="108" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 56 324 H 88 V 432 H 56 Q 48 432 48 424 V 332 Q 48 324 56 324 Z" fill="#0B4189" />
+          <text x="68" y="384" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">E2</text>
+          <text x="102" y="373" fill="#0B4189" class="node-name" font-size="18">门店</text>
+          <text x="102" y="397" fill="#404040" font-size="13">收银 / 会籍</text>
+        </g>
+        <g data-id="E3" data-kind="e">
+          <title>E3   云仓 拣货出库 / 库存</title>
+          <rect x="48" y="476" width="176" height="108" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 56 476 H 88 V 584 H 56 Q 48 584 48 576 V 484 Q 48 476 56 476 Z" fill="#0B4189" />
+          <text x="68" y="536" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">E3</text>
+          <text x="102" y="525" fill="#0B4189" class="node-name" font-size="18">云仓</text>
+          <text x="102" y="549" fill="#404040" font-size="13">拣货出库 / 库存</text>
+        </g>
+        <g data-id="E4" data-kind="e">
+          <title>E4 配送商</title>
+          <rect x="1056" y="172" width="176" height="108" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 1192 172 H 1224 Q 1232 172 1232 180 V 272 Q 1232 280 1224 280 H 1192 Z" fill="#0B4189" />
+          <text x="1212" y="232" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">E4</text>
+          <text x="1070" y="233" fill="#0B4189" class="node-name" font-size="18">配送商</text>
+        </g>
+        <g data-id="E5" data-kind="e">
+          <title>E5 供应商与厂商</title>
+          <rect x="1056" y="324" width="176" height="108" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 1192 324 H 1224 Q 1232 324 1232 332 V 424 Q 1232 432 1224 432 H 1192 Z" fill="#0B4189" />
+          <text x="1212" y="384" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">E5</text>
+          <text x="1070" y="385" fill="#0B4189" class="node-name" font-size="18">供应商与厂商</text>
+        </g>
+        <g data-id="E6" data-kind="e">
+          <title>E6   内部岗位 采购 / 验收 / 售后 / 库存管理 / 经理</title>
+          <rect x="1056" y="476" width="176" height="108" rx="8" fill="#F2F2F2" stroke="#0B4189" stroke-width="1.5" />
+          <path d="M 1192 476 H 1224 Q 1232 476 1232 484 V 576 Q 1232 584 1224 584 H 1192 Z" fill="#0B4189" />
+          <text x="1212" y="536" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">E6</text>
+          <text x="1070" y="514" fill="#0B4189" class="node-name" font-size="18">内部岗位</text>
+          <text x="1070" y="538" fill="#404040" font-size="13">采购 / 验收 / 售后</text>
+          <text x="1070" y="557" fill="#404040" font-size="13">库存管理 / 经理</text>
+        </g>
+        <rect x="48" y="604" width="1184" height="1" fill="#A6A6A6" />
+        <rect x="48" y="624" width="20" height="13" rx="2" fill="#F2F2F2" stroke="#0B4189" stroke-width="1" />
+        <text x="78" y="635" fill="#404040" font-size="13">外部实体</text>
+        <ellipse cx="180" cy="630" rx="11" ry="7" fill="#0B4189" />
+        <text x="201" y="635" fill="#404040" font-size="13">数据加工</text>
+        <line x1="294" y1="630" x2="325" y2="630" fill="none" stroke="#666666" stroke-width="2" marker-end="url(#arrow-in)" />
+        <text x="336" y="635" fill="#404040" font-size="13">输入系统</text>
+        <line x1="429" y1="630" x2="460" y2="630" fill="none" stroke="#0B4189" stroke-width="2" marker-end="url(#arrow-out)" />
+        <text x="471" y="635" fill="#0B4189" font-size="13">系统输出</text>
+        <text x="1232" y="635" fill="#404040" font-size="13" text-anchor="end">依据第 3 步 71 步业务流程与第 4 步基线</text>
+        <text x="48" y="669" fill="#404040" font-size="13">门店库存由加工 5 按地点统一记账，门店报实盘并接收门店库存与可售量结果；本期不设云仓→门店调拨。</text>
+        <text x="48" y="693" fill="#404040" font-size="13">E1 的订单交换含取消请求与配送状态。E2 办理原交易退货时提交现场查验结果，并接收退货与退款结果。</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>
